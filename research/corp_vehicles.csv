@@ -1,0 +1,261 @@
+﻿owner,owner_from,maker_only,record,kind,use,manufacturer,model,affiliation_flat,entity_template
+TraumaTeam,name,,Vehicle.av_trauma,AV,generic,,,Unaffiliated,?
+TraumaTeam,name,,Vehicle.av_trauma_savable,AV,generic,,,Unaffiliated,?
+TraumaTeam,name,,Vehicle.ma_hey_spr_12_trauma_av,AV,minor activity,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_02.ent
+TraumaTeam,name,,Vehicle.ma_hey_spr_12_trauma_av_engine_on,AV,minor activity,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_02.ent
+TraumaTeam,name,,Vehicle.mws_pac_06_trauma_av,AV,mini-world story,,,Unaffiliated,base\open_world\mini_world_stories\pacifica\mws_pac_06\vehicles\mws_pac_06_trauma_av_safe.ent
+TraumaTeam,name,,Vehicle.q001_trauma_av,AV,quest q001,,,Unaffiliated,base\quest\main_quests\prologue\q001\entities\av_trauma.ent
+TraumaTeam,name,,Vehicle.sq021_av_trauma,AV,quest sq021,,,Unaffiliated,base\quest\side_quests\sq021\entities\sq021_av_trauma.ent
+TraumaTeam,name,,Vehicle.sq024_trauma_team_av,AV,quest sq024,,,Unaffiliated,?
+TraumaTeam,name,,Vehicle.trauma_team_av_model_toy,AV,test/prop,,,Unaffiliated,base\open_world\mini_world_stories\watson\mws_wat_08\entities\trauma_team_av_model.ent
+NetWatch,name,,Vehicle.v_utility4_militech_behemoth_netwatch,Car,generic,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_netwatch_01.ent
+NetWatch,name,,Vehicle.mws_se5_06_netwatch_car,Car,mini-world story,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NetWatch,name,,Vehicle.mws_se5_06_netwatch_truck,Car,mini-world story,Kaukaz,Bratsk,Unaffiliated,base\vehicles\decoration\entities\v_utility4_kaukaz_bratsk__deco_6wheel_02.ent
+NetWatch,name,,Vehicle.mws_se5_06_netwatch_van,Car,mini-world story,Villefort,Columbus,Unaffiliated,base\open_world\mini_world_stories\badlands\se5\mws_se5_06\assets\entities\mws_se5_06_netwatch_truck.ent
+NetWatch,name,,Vehicle.mws_se5_08_netwatch_car,Car,mini-world story,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NetWatch,template,,Vehicle.q305_broken_truck,Car,quest q305,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_netwatch_crashed_01.ent
+KangTao,name,,Vehicle.v_standard25_villefort_columbus_kangtao,Car,generic,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+KangTao,name,,Vehicle.v_standard2_villefort_cortes_kangtao,Car,generic,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+KangTao,name,,Vehicle.v_utility4_militech_behemoth_kangtao,Car,generic,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+KangTao,name,,Vehicle.q104_av_kang_tao_civilian,AV,quest q104,,,Unaffiliated,base\vehicles\special\av_zetatech_surveyor_basic_01.ent
+KangTao,name,,Vehicle.cs_savable_villefort_columbus_kangtao,Car,cutscene/savable copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+KangTao,name,,Vehicle.cs_savable_villefort_columbus_kangtao_broken,Car,cutscene/savable copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+KangTao,name,,Vehicle.cs_savable_villefort_columbus_kangtao_disabled_interactions,Car,cutscene/savable copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+KangTao,name,,Vehicle.cs_savable_villefort_cortes_kangtao,Car,cutscene/savable copy,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+KangTao,name,,Vehicle.cs_savable_villefort_cortes_kangtao_broken,Car,cutscene/savable copy,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+KangTao,name,,Vehicle.cs_savable_villefort_cortes_kangtao_disabled_interactions,Car,cutscene/savable copy,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+KangTao,name,,Vehicle.hackable_villefort_columbus_kangtao,Car,quickhack target copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+KangTao,name,,Vehicle.hackable_villefort_cortes_kangtao,Car,quickhack target copy,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+KangTao,name,,Vehicle.sts_std_arr_06_kangtao_car,Car,street story,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+KangTao,name,,Vehicle.v_standard25_villefort_columbus_kangtao_courier,Car,courier job,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+KangTao,name,,Vehicle.v_standard2_villefort_cortes_kangtao_courier,Car,courier job,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+Arasaka,name,,Vehicle.v_standard25_villefort_columbus_arasaka,Car,generic,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+Arasaka,name,,Vehicle.v_standard2_villefort_cortes_arasaka,Car,generic,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+Arasaka,name,,Vehicle.q000_arasaka_av,AV,quest q000,,,Unaffiliated,base\quest\main_quests\prologue\q000\entities\q000_arasaka_av.ent
+Arasaka,name,,Vehicle.q000_arasaka_lux_av,AV,quest q000,,,Unaffiliated,base\quest\main_quests\prologue\q000\entities\q000_arasaka_lux_av.ent
+Arasaka,name,,Vehicle.q108_arasaka_helicopter,AV,quest q108,,,Unaffiliated,base\quest\main_quests\part1\q108\entities\q108_arasaka_helicopter.ent
+Arasaka,name,,Vehicle.q112_arasaka_av,AV,quest q112,,,Unaffiliated,base\quest\main_quests\part1\q112\vehicles\q112_arasaka_av.ent
+Arasaka,name,,Vehicle.q112_arasaka_av_static,AV,quest q112,,,Unaffiliated,base\quest\main_quests\part1\q112\vehicles\q112_arasaka_av_static.ent
+Arasaka,name,,Vehicle.cs_savable_villefort_columbus_arasaka,Car,cutscene/savable copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+Arasaka,name,,Vehicle.cs_savable_villefort_columbus_arasaka_broken,Car,cutscene/savable copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+Arasaka,name,,Vehicle.cs_savable_villefort_columbus_arasaka_disabled_interactions,Car,cutscene/savable copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+Arasaka,name,,Vehicle.hackable_villefort_columbus_arasaka,Car,quickhack target copy,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+Arasaka,name,,Vehicle.mws_cct_dtn_02_arasaka_car,Car,mini-world story,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Arasaka,name,,Vehicle.q000_arasaka_chase_car,Car,quest q000,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Arasaka,name,,Vehicle.q108_arasaka_car,Car,quest q108,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+Arasaka,name,,Vehicle.q112_arasaka_suv,Car,quest q112,Chevillon,Emperor,Unaffiliated,base\quest\main_quests\part1\q112\vehicles\q112_arasaka_suv.ent
+Arasaka,template,,Vehicle.sa_ep1_courier_outro_behemoth,Car,courier job,Militech,,Unaffiliated,ep1\openworld\sandbox_activities\courier_spot\outro_quest\outro_dock\entities\sa_ep1_courier_outro_arasaka_truck_behemoth.ent
+Arasaka,name,,Vehicle.v_standard3_chevalier_emperor_arasaka_courier,Car,courier job,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Arasaka,name,,Vehicle.q005_arasaka_heavy_combat_drone,Drone,quest q005,,,Unaffiliated,base\quest\main_quests\prologue\q005\entities\q005_arasaka_drone.ent
+Arasaka,name,,Vehicle.q005_arasaka_light_combat_drone,Drone,quest q005,,,Unaffiliated,base\quest\main_quests\prologue\q005\entities\q005_arasaka_drone_small.ent
+Arasaka,name,,Vehicle.q112_large_arasaka_drone,Drone,quest q112,,,Unaffiliated,base\quest\main_quests\part1\q112\vehicles\q112_large_arasaka_drone.ent
+Zetatech,name,,Vehicle.av_zetatech_atlus,AV,generic,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_02.ent
+Zetatech,name,,Vehicle.av_zetatech_atlus_no_thruster,AV,generic,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_02.ent
+Zetatech,name,,Vehicle.av_zetatech_octant,AV,generic,,Octant,Unaffiliated,base\vehicles\special\av_zetatech_octant.ent
+Zetatech,name,,Vehicle.av_zetatech_surveyor,AV,generic,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_surveyor_basic_01.ent
+Zetatech,name,,Vehicle.av_zetatech_valgus,AV,generic,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_valgus_basic_01.ent
+Zetatech,name,,Vehicle.av_zetatech_valgus_quest,AV,generic,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_valgus_basic_01.ent
+Zetatech,template,,Vehicle.sa_ep1_airdrop_av,AV,generic,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_surveyor_basic_01.ent
+Zetatech,template,,Vehicle.ma_pac_cvi_08_av_atlus,AV,minor activity,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_02.ent
+Zetatech,template,,Vehicle.mq027_news_av,AV,quest mq027,,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_01.ent
+Zetatech,name,,Vehicle.q104_av_zetatech,AV,quest q104,,,Unaffiliated,base\quest\main_quests\part1\q104\entities\q104_av.ent
+Zetatech,template,,Vehicle.q305_medical_helicopter,AV,quest q305,Zetatech,,Unaffiliated,ep1\vehicles\special\av_zetatech_valgus_nusa_basic_02.ent
+Zetatech,name,,Vehicle.sts_std_arr_12_av_zetatech_atlus,AV,street story,Zetatech,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_02.ent
+Zetatech,name,,Vehicle.sts_std_arr_12_zetatech_car,Car,street story,Chevillon,Emperor,Unaffiliated,base\open_world\street_stories\santo_domingo\arroyo\sts_std_arr_12\entities\sts_std_arr_12_zetatech_car.ent
+Barghest,name,,Vehicle.av_kurt_barghest,AV,generic,,,Unaffiliated,ep1\gameplay\air_traffic\av_kurt_security_platform.ent
+Barghest,name,,Vehicle.kurtz_brennan_apollo_bike,Bike,generic,Brennan,Kusanagi,Barghest,ep1\vehicles\sportbike\v_sportbike3_brennan_apollo_basic_01.ent
+Barghest,name,,Vehicle.v_sportbike3_brennan_apollo_kurtz,Bike,generic,Brennan,Kusanagi,Unaffiliated,ep1\vehicles\sportbike\v_sportbike3_brennan_apollo_basic_01.ent
+Barghest,name,,Vehicle.kurtz_thorton_1,Car,generic,Thorton,,Barghest,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.kurtz_thorton_2,Car,generic,Thorton,,Barghest,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_cd_01.ent
+Barghest,name,,Vehicle.kurtz_thorton_no_hull_1,Car,generic,Thorton,,Barghest,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_no_hull_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_colby_pickup_kurtz,Car,generic,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_colby_pickup_kurtz_cd,Car,generic,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_cd_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_colby_pickup_kurtz_cd_no_hull,Car,generic,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_cd_no_hull_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_colby_pickup_kurtz_no_hull,Car,generic,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_no_hull_01.ent
+Barghest,name,,Vehicle.v_standard2_archer_hella_kurtz,Car,generic,Archer,,Unaffiliated,ep1\vehicles\standard\v_standard2_archer_hella_ep1__kurtz_01.ent
+Barghest,name,,Vehicle.v_standard3_mahir_supron_kurtz,Car,generic,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.v_standard3_mahir_supron_kurtz_basic_mq304,Car,generic,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_mq304.ent
+Barghest,name,,Vehicle.v_standard3_mahir_supron_kurtz_overlander,Car,generic,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.v_utility4_kaukaz_zeya_kurtz,Car,generic,Kaukaz,Zeya,Unaffiliated,ep1\vehicles\utility\v_utility4_kaukaz_zeya__kurtz_01.ent
+Barghest,name,,Vehicle.v_utility4_militech_behemoth_kurtz,Car,generic,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_basic_01.ent
+Barghest,name,,Vehicle.q302_kurtz_av_manticore,AV,quest q302,,,Unaffiliated,ep1\quest\main_quests\q302\entities\q302_kurtz_av_manticore.ent
+Barghest,name,,Vehicle.mws_kurtz_brennan_apollo,Bike,mini-world story,Brennan,Kusanagi,Unaffiliated,ep1\vehicles\sportbike\v_sportbike3_brennan_apollo_basic_01.ent
+Barghest,name,,Vehicle.cs_savable_archer_hella_kurtz,Car,cutscene/savable copy,Archer,,Unaffiliated,ep1\vehicles\standard\v_standard2_archer_hella_ep1__kurtz_01.ent
+Barghest,name,,Vehicle.cs_savable_kaukaz_zeya_kurtz,Car,cutscene/savable copy,Kaukaz,Zeya,Unaffiliated,ep1\vehicles\utility\v_utility4_kaukaz_zeya__kurtz_01.ent
+Barghest,name,,Vehicle.cs_savable_mahir_supron_kurtz,Car,cutscene/savable copy,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.cs_savable_militech_behemoth_kurtz,Car,cutscene/savable copy,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_basic_01.ent
+Barghest,name,,Vehicle.cs_savable_thorton_colby_pickup_kurtz,Car,cutscene/savable copy,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.ep1_hackable_archer_hella_kurtz,Car,quickhack target copy,Archer,,Unaffiliated,ep1\vehicles\standard\v_standard2_archer_hella_ep1__kurtz_01.ent
+Barghest,name,,Vehicle.ep1_hackable_kaukaz_zeya_kurtz,Car,quickhack target copy,Kaukaz,Zeya,Unaffiliated,ep1\vehicles\utility\v_utility4_kaukaz_zeya__kurtz_01.ent
+Barghest,name,,Vehicle.ep1_hackable_mahir_supron_kurtz,Car,quickhack target copy,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.ep1_hackable_militech_behemoth_kurtz,Car,quickhack target copy,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_basic_01.ent
+Barghest,name,,Vehicle.ep1_hackable_thorton_colby_pickup_kurtz,Car,quickhack target copy,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.kurtz_mahir_supron_heat_3,Car,police/heat response,Mahir,,Barghest,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_no_cd_01.ent
+Barghest,name,,Vehicle.kurtz_mahir_supron_heat_3_cd,Car,police/heat response,Mahir,,Barghest,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,template,,Vehicle.mq301_kurt_protection_car,Car,quest mq301,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.mws_mahir_supron_kurtz,Car,mini-world story,Mahir,,Barghest,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.mws_standard25_thorton_kurtz,Car,mini-world story,Thorton,,Barghest,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,template,,Vehicle.q301_wtc_kurt_pickup,Car,quest q301,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,template,,Vehicle.q301_wtc_kurt_supron,Car,quest q301,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,template,,Vehicle.q302_militia_car_reed_ambush,Car,quest q302,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.q302_protest_kurtz_supron,Car,quest q302,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.q304_kurtz_army_colby_pickup_no_interactions,Car,quest q304,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.q304_kurtz_army_colby_pickup_no_interactions_scanning,Car,quest q304,Thorton,,Unaffiliated,ep1\quest\main_quests\q304\entities\scanning_cars\q304_scanning_kurtz_army_pickup.ent
+Barghest,name,,Vehicle.v_standard25_thorton_colby_pickup_kurtz_courier,Car,courier job,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_colby_pickup_kurtz_player,Car,player-owned,Thorton,,Unaffiliated,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_kurtz_no_hull_01_prevention,Car,police/heat response,Thorton,,Barghest,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_no_hull_01.ent
+Barghest,name,,Vehicle.v_standard25_thorton_kurtz_no_hull_02_prevention,Car,police/heat response,Thorton,,Barghest,ep1\vehicles\standard\v_standard25_thorton_colby_pickup__kurtz_01.ent
+Barghest,name,,Vehicle.v_standard3_mahir_supron_kurtz_player,Car,player-owned,Mahir,,Unaffiliated,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_01.ent
+Barghest,name,,Vehicle.v_standard3_mahir_supron_kurtz_prevention,Car,police/heat response,Mahir,,Barghest,ep1\vehicles\standard\v_standard3_mahir_supron_kurtz_basic_no_cd_01.ent
+MaxTac,name,,Vehicle.max_tac_av,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.max_tac_av1,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.max_tac_av2,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.max_tac_av3,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.max_tac_av_2nd_wave1,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.max_tac_av_2nd_wave2,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.max_tac_av_2nd_wave3,AV,generic,,,Unaffiliated,base\dependencies\vehicles\special\av_zetatech_surveyor_basic_01_ep1.ent
+MaxTac,name,,Vehicle.v_standard25_thorton_merrimac_maxtac,Car,generic,Thorton,Merrimac,NCPD,ep1\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+MaxTac,name,,Vehicle.v_utility4_militech_behemoth_maxtac,Car,generic,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_netwatch_01.ent
+MaxTac,name,,Vehicle.mq030_max_tac_av,AV,quest mq030,,,Unaffiliated,base\quest\minor_quests\mq030\characters\mq030_max_tac_av.ent
+MaxTac,name,,Vehicle.q001_max_tac_av,AV,quest q001,,,Unaffiliated,base\vehicles\special\av_zetatech_surveyor_basic_01.ent
+MaxTac,name,,Vehicle.q001_maxtac_av,AV,quest q001,,,Unaffiliated,base\quest\main_quests\prologue\q001\entities\av_maxtac.ent
+MaxTac,name,,Vehicle.q110_max_tac_heli,AV,quest q110,,,Unaffiliated,base\quest\main_quests\part1\q110\entities\q110_max_tac_heli.ent
+MaxTac,name,,Vehicle.q304_max_tac_av,AV,quest q304,,,Unaffiliated,ep1\quest\main_quests\q304\entities\q304_max_tac_av.ent
+MaxTac,name,,Vehicle.q304_max_tac_av_detailed,AV,quest q304,,,Unaffiliated,ep1\quest\main_quests\q304\entities\q304_max_tac_av_detailed.ent
+MaxTac,name,,Vehicle.sq018_maxtac_av,AV,quest sq018,,,Unaffiliated,?
+MaxTac,name,,Vehicle.ncpd_suv_thorton_merrimac_maxtac,Car,police/heat response,Thorton,Merrimac,NCPD,ep1\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+MaxTac,template,,Vehicle.q305_apc,Car,quest q305,Militech,,Unaffiliated,ep1\quest\main_quests\q305\vehicles\q305_maxtac_apc.ent
+MaxTac,name,,Vehicle.q305_maxtac_hellhound,Car,quest q305,Militech,,Unaffiliated,ep1\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+MaxTac,name,,Vehicle.v_standard25_thorton_merrimac_maxtac_prevention,Car,police/heat response,Thorton,Merrimac,NCPD,ep1\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+NCPD,name,,Vehicle.v_sportbike3_brennan_apollo_police,Bike,generic,Brennan,Kusanagi,Unaffiliated,base\vehicles\sportbike\v_sportbike3_brennan_apollo_police_01.ent
+NCPD,name,,Vehicle.sobchak_ncpd_vehicle,Car,generic,Villefort,Cortes,Unaffiliated,base\quest\character_vehicles\sobchak_ncpd_vehicle.ent
+NCPD,name,,Vehicle.v_007_interceptor_police,Car,generic,Villefort,Cortes,Unaffiliated,base\vehicles\standard\v_standard2_villefort_cortes_01__basic_01.ent
+NCPD,name,,Vehicle.v_standard25_thorton_merrimac_police,Car,generic,Thorton,Merrimac,NCPD,base\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+NCPD,template,,Vehicle.v_standard2_archer_hella_ncu,Car,generic,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_hella_police,Car,generic,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_hella_police_mws,Car,generic,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_hella_police_siren,Car,generic,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_hella_police_sts_ep1_10,Car,generic,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police,Car,generic,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_border_patrol,Car,generic,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_mws,Car,generic,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_sheriff,Car,generic,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_siren,Car,generic,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_police,Car,generic,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_police_mws,Car,generic,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_police_siren,Car,generic,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.v_standard3_militech_hellhound_police,Car,generic,Militech,,NCPD,base\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+NCPD,name,,Vehicle.v_utility4_militech_behemoth_border_patrol,Car,generic,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+NCPD,name,,Vehicle.v_utility4_militech_behemoth_police,Car,generic,Militech,,Unaffiliated,ep1\vehicles\utility\v_utilty4_militech_behemoth_police_01.ent
+NCPD,name,,Vehicle.q000_nomad_border_patrol_heli,AV,quest q000,,,Unaffiliated,base\quest\main_quests\prologue\q000\entities\q000_border_patrol_heli.ent
+NCPD,name,,Vehicle.q001_police_av,AV,quest q001,,,Unaffiliated,base\quest\main_quests\prologue\q001\entities\av_police.ent
+NCPD,name,,Vehicle.sq026_av_ncpd,AV,quest sq026,,,Unaffiliated,base\vehicles\special\av_zetatech_atlus_basic_01.ent
+NCPD,name,,Vehicle.ncpd_brennan_apollo_bike,Bike,police/heat response,Brennan,Kusanagi,NCPD,base\vehicles\sportbike\v_sportbike3_brennan_apollo_police_01.ent
+NCPD,name,,Vehicle.v_sportbike3_brennan_apollo_basic_01_prevention,Bike,police/heat response,Brennan,Kusanagi,Barghest,ep1\vehicles\sportbike\v_sportbike3_brennan_apollo_basic_01.ent
+NCPD,name,,Vehicle.border_patrol_chevalier_emperor_militech_heat_3,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NCPD,name,,Vehicle.border_patrol_villefort_cortes_heat_1,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.border_patrol_villefort_cortes_heat_2,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_archer_hella_police_siren,Car,cutscene/savable copy,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.cs_savable_archer_hella_police_siren_broken,Car,cutscene/savable copy,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.cs_savable_archer_hella_police_siren_disabled_interactions,Car,cutscene/savable copy,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.cs_savable_chevalier_emperor_police_siren,Car,cutscene/savable copy,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_chevalier_emperor_police_siren_broken,Car,cutscene/savable copy,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_chevalier_emperor_police_siren_disabled_interactions,Car,cutscene/savable copy,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_v_standard25_thorton_merrimac_police,Car,cutscene/savable copy,Thorton,Merrimac,NCPD,base\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+NCPD,name,,Vehicle.cs_savable_v_standard25_thorton_merrimac_police_siren,Car,cutscene/savable copy,Thorton,Merrimac,NCPD,base\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+NCPD,name,,Vehicle.cs_savable_v_standard3_militech_hellhound_police,Car,cutscene/savable copy,Militech,,NCPD,base\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+NCPD,name,,Vehicle.cs_savable_v_standard3_militech_hellhound_police_siren,Car,cutscene/savable copy,Militech,,NCPD,base\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+NCPD,name,,Vehicle.cs_savable_villefort_cortes_police,Car,cutscene/savable copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_villefort_cortes_police_broken,Car,cutscene/savable copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_villefort_cortes_police_disabled_interactions,Car,cutscene/savable copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_villefort_cortes_police_siren,Car,cutscene/savable copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_villefort_cortes_police_siren_broken,Car,cutscene/savable copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.cs_savable_villefort_cortes_police_siren_disabled_interactions,Car,cutscene/savable copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.hackable_archer_hella_police_siren,Car,quickhack target copy,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.hackable_chevalier_emperor_police_siren,Car,quickhack target copy,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.hackable_militech_hellhound_police_siren,Car,quickhack target copy,Militech,,NCPD,base\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+NCPD,name,,Vehicle.hackable_thorton_merrimac_police_siren,Car,quickhack target copy,Thorton,Merrimac,NCPD,base\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+NCPD,name,,Vehicle.hackable_villefort_cortes_police,Car,quickhack target copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.hackable_villefort_cortes_police_siren,Car,quickhack target copy,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.mq005_police_car,Car,quest mq005,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.ncpd_archer_hella_heat_2,Car,police/heat response,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.ncpd_archer_hella_heat_3,Car,police/heat response,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.ncpd_hellhound_heat_5,Car,police/heat response,Militech,,NCPD,base\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+NCPD,name,,Vehicle.ncpd_suv_chevalier_emperor_heat_4,Car,police/heat response,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.ncpd_thorton_merrimac_police_heat_4,Car,police/heat response,Thorton,Merrimac,NCPD,base\vehicles\standard\v_standard25_thorton_merrimac_01_basic_01.ent
+NCPD,name,,Vehicle.ncpd_villefort_cortes_heat_1,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.ncpd_villefort_cortes_heat_2,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.q000_kid_police_car,Car,quest q000,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.q000_kid_police_car_lights,Car,quest q000,Villefort,Cortes,NCPD,base\quest\main_quests\prologue\q000\entities\q000_kid_police_car.ent
+NCPD,name,,Vehicle.q000_kid_police_car_lights_02,Car,quest q000,Villefort,Cortes,NCPD,base\quest\main_quests\prologue\q000\entities\q000_kid_police_car.ent
+NCPD,name,,Vehicle.q000_nomad_v_standard2_villefort_cortes_police,Car,quest q000,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.q000_sheriffs_car,Car,quest q000,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.q001_barricade_police_cars,Car,quest q001,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.q301_border_ncpd_car,Car,quest q301,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.sq021_farm_police_1,Car,quest sq021,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.sq021_farm_police_2,Car,quest sq021,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,template,,Vehicle.sq023_companys_car,Car,quest sq023,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+NCPD,name,,Vehicle.sq024_police_vehicle_1,Car,quest sq024,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.sq024_police_vehicle_2,Car,quest sq024,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard25_thorton_colby_nomad_prevention,Car,police/heat response,Thorton,,Unaffiliated,base\vehicles\standard\v_standard25_thorton_colby_pickup_nomad__basic_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_hella_police_prevention,Car,police/heat response,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_hella_police_prevention_2,Car,police/heat response,Archer,,NCPD,base\vehicles\standard\v_standard2_archer_hella__police_01.ent
+NCPD,name,,Vehicle.v_standard2_archer_quartz_nomad_prevention,Car,police/heat response,Archer,,Unaffiliated,base\vehicles\standard\v_standard2_archer_quartz_nomad__01.ent
+NCPD,name,,Vehicle.v_standard2_thorton_galena_nomad_prevention,Car,police/heat response,Thorton,GalenaNomad,Unaffiliated,base\vehicles\standard\v_standard2_thorton_galena_nomad__01.ent
+NCPD,name,,Vehicle.v_standard2_thorton_galena_nomad_prevention_2,Car,police/heat response,Thorton,GalenaNomad,Unaffiliated,base\vehicles\standard\v_standard2_thorton_galena_nomad__01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_border_patrol_prevention,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_border_patrol_prevention_2,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_prevention,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard2_villefort_cortes_police_prevention_2,Car,police/heat response,Villefort,Cortes,NCPD,base\vehicles\standard\v_standard2_villefort_cortes_01__police_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_militech_border_prevention,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_militech_wasteland_heavy_prevention,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_militech_wasteland_prevention,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_militech_wasteland_prevention_2,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+NCPD,name,,Vehicle.v_standard3_chevalier_emperor_police_prevention,Car,police/heat response,Chevillon,Emperor,NCPD,base\vehicles\standard\v_standard3_chevalier_emperor_01__police_01.ent
+Militech,name,,Vehicle.v_standard3_chevalier_emperor_militech,Car,generic,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.v_militech_basilisk_militech,Tank,generic,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Militech,name,,Vehicle.q114_militech_av,AV,quest q114,Militech,,Unaffiliated,base\vehicles\special\av_militech_manticore_basic_01.ent
+Militech,name,,Vehicle.q114_militech_mechdrop_av,AV,quest q114,Militech,,Unaffiliated,base\quest\main_quests\part1\q114\entities\vehicles\q114_militech_av_dropmech.ent
+Militech,name,,Vehicle.q114_militech_missile_av,AV,quest q114,Zetatech,,Unaffiliated,base\quest\main_quests\part1\q114\entities\vehicles\q114_militech_missile_av.ent
+Militech,name,,Vehicle.q114_militech_response_bike,Bike,quest q114,Arch,Kusanagi,Unaffiliated,base\vehicles\sportbike\v_sportbike2_arch_nemesis_basic_01.ent
+Militech,name,,Vehicle.q114_militech_gun_wagon,Car,quest q114,Kaukaz,Bratsk,Unaffiliated,?
+Militech,name,,Vehicle.q114_militech_gun_wagon_test,Car,quest q114,Kaukaz,Bratsk,Unaffiliated,?
+Militech,name,,Vehicle.q114_militech_gun_wagon_turrets,Car,quest q114,Kaukaz,Bratsk,Unaffiliated,?
+Militech,name,,Vehicle.q114_militech_gun_wagon_turrets_noturrets_test,Car,quest q114,Kaukaz,Bratsk,Unaffiliated,?
+Militech,name,,Vehicle.q114_militech_missile_truck_final,Car,quest q114,Kaukaz,Bratsk,Unaffiliated,base\quest\main_quests\part1\q114\entities\vehicles\q114_missile_truck_final.ent
+Militech,name,,Vehicle.q114_militech_response_car,Car,quest q114,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.sq027_militech_suv,Car,quest sq027,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.v_standard3_chevalier_emperor_militech_courier,Car,courier job,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.wasteland_chevalier_emperor_militech_heat_1,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.wasteland_chevalier_emperor_militech_heat_2,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.wasteland_chevalier_emperor_militech_heat_3,Car,police/heat response,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Militech,name,,Vehicle.q114_militech_panzer,Tank,quest q114,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Militech,maker,yes,Vehicle.av_militech,AV,generic,,,Unaffiliated,?
+Militech,maker,yes,Vehicle.av_militech_manticore,AV,generic,Militech,,Unaffiliated,base\vehicles\special\av_militech_manticore_basic_01.ent
+Militech,maker,yes,Vehicle.av_militech_manticore_no_thruster,AV,generic,Militech,,Unaffiliated,base\vehicles\special\av_militech_manticore_basic_01.ent
+Militech,maker,yes,Vehicle.av_militech_manticore_quest,AV,generic,Militech,,Unaffiliated,base\vehicles\special\av_militech_manticore_basic_01.ent
+Militech,maker,yes,Vehicle.v_standard3_militech_hellhound,Car,generic,Militech,,Unaffiliated,ep1\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+Militech,maker,yes,Vehicle.v_utility4_militech_behemoth,Car,generic,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.v_utility4_militech_behemoth_quest,Car,generic,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.panam_panzer,Tank,generic,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Militech,maker,yes,Vehicle.panam_panzer_q202,Tank,generic,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Militech,maker,yes,Vehicle.v_militech_basilisk,Tank,generic,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Militech,maker,yes,Vehicle.v_militech_basilisk_transport,Tank,generic,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Militech,maker,yes,Vehicle.q003_manticore,AV,quest q003,Militech,,Unaffiliated,base\quest\main_quests\prologue\q003\entities\q003_av_001_militech_manticore.ent
+Militech,maker,yes,Vehicle.q305_av_militech_manticore,AV,quest q305,Militech,,Unaffiliated,ep1\quest\main_quests\q305\vehicles\q305_av_militech_manticore.ent
+Militech,maker,yes,Vehicle.q307_militech_manticore,AV,quest q307,Militech,,Unaffiliated,ep1\quest\main_quests\q307\entities\q307_ent_militech_manticore.ent
+Militech,maker,yes,Vehicle.cs_savable_militech_behemoth,Car,cutscene/savable copy,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.cs_savable_militech_behemoth_broken,Car,cutscene/savable copy,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.cs_savable_militech_behemoth_disabled_interactions,Car,cutscene/savable copy,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.hackable_militech_behemoth,Car,quickhack target copy,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.mq301_kurt_delivery_car,Car,quest mq301,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.q000_nomad_v_utility4_militech_behemoth_quest,Car,quest q000,Militech,,Unaffiliated,base\vehicles\utility\v_utility4_militech_behemoth_basic_01.ent
+Militech,maker,yes,Vehicle.q304_v_utility4_militech_behemoth_quest_scanning,Car,quest q304,Militech,,Unaffiliated,ep1\quest\main_quests\q304\entities\scanning_cars\q304_scanning_militech_behemoth.ent
+Militech,maker,yes,Vehicle.v_standard3_militech_hellhound_courier,Car,courier job,Militech,,Unaffiliated,ep1\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+Militech,maker,yes,Vehicle.v_standard3_militech_hellhound_player,Car,player-owned,Militech,,Unaffiliated,ep1\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent
+Militech,maker,yes,Vehicle.q114_nomad_panzer,Tank,quest q114,Militech,Basilisk,Unaffiliated,base\vehicles\special\v_militech_basilisk_01__basic_01.ent
+Corpo (no corp),name,,Vehicle.v_012_corpo_suv,Car,generic,Chevillon,Emperor,Unaffiliated,base\vehicles\standard\v_standard3_chevalier_emperor_01__basic_01.ent
+Corpo (no corp),name,,Vehicle.v_standard25_villefort_columbus_corpo,Car,generic,Villefort,Columbus,Unaffiliated,base\vehicles\standard\v_standard25_villefort_columbus_01__basic_01.ent
+Corpo (no corp),name,,Vehicle.q101_corpo_av,AV,quest q101,,,Unaffiliated,base\quest\main_quests\part1\q101\entities\q101_corpo_av.ent
+Corpo (no corp),name,,Vehicle.sq021_corpo_av,AV,quest sq021,,,Unaffiliated,?
+Corpo (no corp),name,,Vehicle.q000_kid_corporate_car,Car,quest q000,Rayfield,Aerondight,Unaffiliated,base\vehicles\sport\v_sport1_rayfield_aerondight__basic_01.ent
