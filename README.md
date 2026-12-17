@@ -10,6 +10,8 @@ force leaders are named, remember V, survive, get promoted and come back.
 - **Standalone.** Its own code; Gang Retaliation is not required. Code borrowed from Gang Retaliation needs
   NovaAntonsito's permission first (that mod is co-owned).
 - **Named task force leaders** fill the role Nemeses have in Gang Retaliation.
+- **As little Lua as possible** (same rule as Gang Retaliation): game logic, state and UI in redscript, data in
+  TweakXL. Lua (Cyber Engine Tweaks) only for what only it can do, such as a settings or debug window.
 
 ## Still open
 

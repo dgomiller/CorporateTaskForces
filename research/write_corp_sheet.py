@@ -42,19 +42,37 @@ def setname(t):
     return t.split("\\")[-1].rsplit(".", 1)[0]
 
 
-def body_of(look, tmpl):
-    for s in (look, setname(tmpl)):
-        m = re.search(r"(?:^|_)(mba|wba|mah|mm|mb|wb|ma|wa)(?:_|$)", s)
-        if m:
-            return {"ma": "Man", "mah": "Man (heavy chrome)", "mm": "Man (mid)", "mb": "Big man", "mba": "Big man",
-                    "wa": "Woman", "wb": "Big woman", "wba": "Big woman"}[m.group(1)]
-    return "Robot/vehicle" if re.search(r"mech|drone|android|droid|bot|av_|wyvern|griffin|octant|minotaur", tmpl + look,
-                                         re.I) else "?"
-
-
 by_t = collections.defaultdict(list)
 for r in recs:
     by_t[r["entity_template"]].append(r)
+
+
+# Body, same rules as GR Spawn Studio's Body dropdown (GRSpawnStudio/build/make_data.py corp_body; keep the two in
+# step): manual override, robot template / record, then the body code in the look or record name, then the template
+# name, then the most common code among the template's looks.
+BODY = {"ma": "Man", "mah": "Man", "mm": "Man", "mb": "Big man", "mba": "Big man", "wa": "Woman", "wb": "Big woman",
+        "wba": "Big woman"}
+BODY_RE = r"(?:^|_)(mba|wba|mah|mm|mb|wb|ma|wa)(?:_|$)"
+BODY_OVERRIDE = {"oda": "Man", "cyberninja_oda": "Man"}   # template stem -> body (RedFalcon: "oda is ma")
+look_body = collections.defaultdict(collections.Counter)
+for r in csv.DictReader(open(HERE / "corp_template_looks.csv", encoding="utf-8-sig")):
+    m = re.search(BODY_RE, r["appearance"])
+    if m:
+        look_body[r["entity_template"]][BODY[m.group(1)]] += 1
+
+
+def body_of(name, tmpl, kind=""):
+    stem = setname(tmpl)
+    if stem in BODY_OVERRIDE:
+        return BODY_OVERRIDE[stem]
+    if kind.startswith("mech") or re.search(r"mch_|mech|drone|android|droid", stem) or \
+            (not kind and by_t[tmpl] and all(r["kind"].startswith("mech") for r in by_t[tmpl])):
+        return "Robot"
+    for s_ in (name, stem):
+        m = re.search(BODY_RE, s_)
+        if m:
+            return BODY[m.group(1)]
+    return look_body[tmpl].most_common(1)[0][0] if look_body[tmpl] else "Unknown"
 
 
 def t_factions(t):
@@ -110,7 +128,7 @@ for t in list(same_as):             # follow chains to the final main set
         seen.add(same_as[t])
         same_as[t] = same_as[same_as[t]]
 
-# faces numbered per faction (head + skin)
+# faces (head + skin): grouped per faction for the summary; ids are numbered across all corps below
 rows = []
 for t in sorted(looks_by_t):
     for p in sorted(looks_by_t[t], key=lambda p: p["look"]):
@@ -120,8 +138,11 @@ for t, p, f in rows:
     k = faces.get(t + "|" + p["look"])
     if k:
         per_f[f].add(k)
-fid = {(f, k): f"A{n}" for f, ks in per_f.items() for n, k in enumerate(sorted(ks), start=1)}
-fcount = collections.Counter((f, faces[t + "|" + p["look"]]) for t, p, f in rows if (t + "|" + p["look"]) in faces)
+# One numbering across all corps (2026-12-16): per-faction ids clashed on templates mixing factions (A48 was two people
+# on gang__ep1_civilianguard_ma), and GR Spawn Studio's face filter works per template. An id = one head + skin.
+all_faces = sorted({k for ks in per_f.values() for k in ks})
+fid = {(f, k): f"A{n}" for n, k in enumerate(all_faces, start=1) for f in per_f}
+fcount = collections.Counter(faces[t + "|" + p["look"]] for t, p, f in rows if (t + "|" + p["look"]) in faces)
 
 
 def chrome(p, head):
@@ -166,7 +187,7 @@ for t, p, f in rows:
                f"Corp record > {rec['faction']} > {rec['record']}" if rec else "", len(by_t[t]),
                *[u.get(h) for h in USER],
                fid.get((f, k), "") if k else "", k[0] if k else "", k[1] if k else "",
-               fcount.get((f, k), "") if k else "", chrome(p, k[0]) if k else "",
+               fcount.get(k, "") if k else "", chrome(p, k[0]) if k else "",
                ", ".join(setname(o) for o in others), ", ".join(same),
                review_of(t, p), t])
 tab = Table(displayName="CorpLooks", ref=f"A1:{openpyxl.utils.get_column_letter(len(H))}{ws.max_row}")
@@ -194,9 +215,9 @@ for t in sorted(set(by_t) | set(looks_by_t), key=lambda t: (t_factions(t), setna
                 ", ".join(sorted(r["record"] for r in rs)[:6]) + (" ..." if len(rs) > 6 else "")])
 
 ws3 = wb.create_sheet("Records")
-ws3.append(["faction", "record", "kind", "rarity", "prefix_type", "location", "plain_twin", "look_set", "template_path"])
+ws3.append(["faction", "record", "body", "kind", "rarity", "prefix_type", "location", "plain_twin", "look_set", "template_path"])
 for r in sorted(recs, key=lambda r: (r["faction"], r["record"])):
-    ws3.append([r["faction"], r["record"], r["kind"], r["rarity"], r["prefix_type"], r["location"], r["plain_twin"],
+    ws3.append([r["faction"], r["record"], body_of(r["record"], r["entity_template"], r["kind"]), r["kind"], r["rarity"], r["prefix_type"], r["location"], r["plain_twin"],
                 setname(r["entity_template"]), r["entity_template"]])
 for w in (ws2, ws3):
     w.auto_filter.ref = w.dimensions
