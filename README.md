@@ -32,10 +32,16 @@ Everything here comes from the game files, offline (WolvenKit CLI + TweakDB), wi
 | `build_corp_looks.py` | Extracts templates, appearance files and head meshes and works out each look's face (writes `faces/`). |
 | `write_corp_sheet.py` | Writes `corp_appearances.xlsx` from that; a re-run keeps the filled-in columns. |
 | `export_corp_vehicles.py` | Writes `corp_vehicles.csv` from TweakDB. |
+| `mark_fighters.py` | Adds `has_weapon` and `excluded` (why a record isn't a real fighter) to `corp_records.csv`; excluded rows are skipped everywhere. |
+| `sheet_removed.csv` | Look-sheet rows RedFalcon ruled out (Duplicate = Yes / "Do Not Use"), kept out of every rebuild. |
 | `tweakdb_flats.py` | Offline TweakDB value reader used by the above. |
 
 GR Spawn Studio reads `corp_records.csv`, `corp_template_looks.csv` and `corp_vehicles.csv` (its "Corp record" source
 and the "Corp: ..." car sets), through `Working/GRSpawnStudio/build/make_data.py`.
+
+## Notes
+
+Research findings and decisions, by session: [NOTES.md](NOTES.md).
 
 ## License
 

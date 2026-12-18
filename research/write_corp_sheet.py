@@ -1,8 +1,12 @@
 """Write corp_appearances.xlsx from build_corp_looks.py's output, laid out like Other/gang_looks/roster_appearances.xlsx.
 
 Sheets:
-  corp_appearances  one row per look set (template) + look. chrome_level / promotionlevel / face_id / notes are
-                    RedFalcon's and are kept on a re-run (matched by look_set + appearance); everything else is redone.
+  corp_appearances  one row per FACTION + look set (template) + look (RedFalcon 2026-12-16: "each faction needs its
+                    own sets of records", checked one faction at a time): faction = the faction of the records that
+                    use the template, so a template shared by three corps gets three blocks. Every column the script
+                    doesn't generate is RedFalcon's (chrome_level, promotionlevel, face_id, notes, Duplicate, any
+                    added later): kept on a re-run by faction + look_set + appearance, along with his column order,
+                    widths and frozen pane.
   LookSets          one row per template: factions, body, looks, records, which other sets share look names and
                     whether those render the same (same .app entry) -> same_as.
   Records           every corp combat record -> its look set.
@@ -18,22 +22,78 @@ XLSX = HERE / "corp_appearances.xlsx"
 parts = json.load(open(HERE / "faces" / "looks_parts.json", encoding="utf-8"))
 faces = {k: tuple(v) for k, v in json.load(open(HERE / "faces" / "face_keys.json", encoding="utf-8")).items()}
 recs = [r for r in csv.DictReader(open(HERE / "corp_records.csv", encoding="utf-8-sig"))
-        if r["kind"] != "non-combat" and r["entity_template"].endswith(".ent")]
+        if r["kind"] != "non-combat" and r["entity_template"].endswith(".ent") and not r.get("excluded")]
+# Factions the mod treats as another (RedFalcon 2026-12-17: "Biotechnica is guarded by Militech ... treat them as a
+# part of Militech"). Keep in step with GRSpawnStudio/build/make_data.py FACTION_AS. The Records sheet keeps the
+# TweakDB faction in tweakdb_faction.
+FACTION_AS = {"Biotechnica": "Militech"}
+for r in recs:
+    r["tweakdb_faction"] = r["faction"]
+    r["faction"] = FACTION_AS.get(r["faction"], r["faction"])
+# excluded (mark_fighters.py): test/dev, base parents, civilian guards, story bosses, friendly, holograms... (2026-12-16)
 USER = ["chrome_level", "promotionlevel", "face_id", "notes"]
 
-# keep RedFalcon's columns from an earlier run
-kept = {}
+GEN = ["faction", "appearance", "look_set", "body", "find_in_studio", "find_in_studio2", "records_that_can_wear_it", "auto_face_id",
+       "head_mesh", "base_head", "auto_base_face_id", "skin", "same_face_looks", "cyberware_parts", "name_also_on", "renders_same_there", "review",
+       "template_path"]                    # generated columns; everything else in the sheet is RedFalcon's
+# 2026-12-17: RedFalcon split find_in_studio into find_in_studio (the record's faction = which faction block the row
+# belongs to) and find_in_studio2 (the record). `faction` is HIS label from then on (Civilian, Generic, NCPD... per
+# row): written once from the record faction, then kept. Rows are matched by record faction + look_set + appearance.
+
+# Rows RedFalcon ruled out (Duplicate = yes, or "Do Not Use..." in notes) are dropped from the sheet for good
+# (2026-12-16): recorded in sheet_removed.csv so a re-run doesn't bring them back.
+REMOVED_CSV = HERE / "sheet_removed.csv"
+removed = {}                            # (record faction, look_set, appearance) -> reason
+if REMOVED_CSV.is_file():
+    for r in csv.DictReader(open(REMOVED_CSV, encoding="utf-8-sig")):
+        f_ = r.get("record_faction") or r.get("faction")
+        removed[(FACTION_AS.get(f_, f_), r["look_set"], r["appearance"])] = r["reason"]
+
+
+def record_faction(d):
+    """The faction block a sheet row belongs to: find_in_studio (split layout) or 'Corp record > F > rec' (older)."""
+    v = str(d.get("find_in_studio") or "").strip()
+    if ">" in v:
+        bits = [b.strip() for b in v.split(">")]
+        v = bits[1] if len(bits) > 2 else bits[0]
+    v = v or str(d.get("faction") or "").strip()
+    return FACTION_AS.get(v, v)
+
+
+def ruled_out(d):
+    if str(d.get("Duplicate") or "").strip().lower() == "yes":
+        return "Duplicate = yes"
+    if re.search(r"do\s*n.?t\s*use", str(d.get("notes") or ""), re.I):
+        return str(d.get("notes")).strip()
+    return ""
+
+
+# keep RedFalcon's columns (values, order, widths, frozen pane) from an earlier run
+kept, label, old_hdr, old_width, old_freeze, merged_out = {}, {}, [], {}, None, {}
 if XLSX.is_file():
     shutil.copyfile(XLSX, HERE / "backups" / "corp_appearances.prev.xlsx")
     ws = openpyxl.load_workbook(XLSX)["corp_appearances"]
-    hdr = [c.value for c in ws[1]]
+    old_hdr = [c.value for c in ws[1] if c.value]
+    old_width = {c.value: ws.column_dimensions[c.column_letter].width for c in ws[1] if c.value}
+    old_freeze = ws.freeze_panes
+    USER = [h for h in old_hdr if h not in GEN] or USER
     for row in ws.iter_rows(min_row=2, values_only=True):
-        d = dict(zip(hdr, row))
-        kept[(d.get("look_set"), d.get("appearance"))] = {h: d.get(h) for h in USER}
+        d = dict(zip(old_hdr, row))
+        key = (record_faction(d), d.get("look_set"), d.get("appearance"))
+        why = ruled_out(d)
+        if why:
+            raw = str(d.get("find_in_studio") or "").strip()
+            if raw in FACTION_AS:       # a merged faction's row: its host faction's own row decides (see below)
+                merged_out[key] = why
+            else:
+                removed.setdefault(key, why)
+            continue
+        f_ = str(d.get("faction") or "").strip()
+        label[key] = FACTION_AS.get(f_, f_) or key[0]
+        vals = {h: d.get(h) for h in USER}
+        if any(v not in (None, "") for v in vals.values()):
+            kept[key] = vals
 
-FACTION_WORDS = [("Arasaka", r"arasaka"), ("Militech", r"militech"), ("KangTao", r"kang_?tao"),
-                 ("TraumaTeam", r"trauma"), ("NetWatch", r"netwatch"), ("Biotechnica", r"biotech"),
-                 ("Zetatech", r"zetatech")]
 TYPE_ORDER = ["generic", "district copy", "district gig", "district encounter", "sts", "ma", "mws", "sa", "ccl", "q",
               "sq", "mq", "other", "test/dev"]
 
@@ -79,60 +139,65 @@ def t_factions(t):
     return sorted({r["faction"] for r in by_t[t]})
 
 
-def look_faction(look, t):
-    for f, pat in FACTION_WORDS:
-        if re.search(pat, look, re.I):
-            return f
-    fs = t_factions(t)
-    return fs[0] if len(fs) == 1 else "Shared"
+def f_recs(t, f):
+    return [r for r in by_t.get(t, []) if r["faction"] == f]
 
 
-def pick_record(t):
-    rs = sorted(by_t[t], key=lambda r: (TYPE_ORDER.index(r["prefix_type"]) if r["prefix_type"] in TYPE_ORDER else 99,
-                                        r["record"]))
+def pick_record(t, f):
+    """Example record for find_in_studio: always one of the row's faction; generic before copies / gigs / quests."""
+    rs = sorted(f_recs(t, f), key=lambda r: (TYPE_ORDER.index(r["prefix_type"]) if r["prefix_type"] in TYPE_ORDER
+                                             else 99, r["record"]))
     return rs[0] if rs else None
 
 
 # looks per template, and render identity (.app + entry) per look name
 looks_by_t = collections.defaultdict(list)
 for k, p in parts.items():
-    looks_by_t[p["template"]].append(p)
+    if p["template"] in by_t:          # templates whose records were all excluded drop out
+        looks_by_t[p["template"]].append(p)
 render = collections.defaultdict(dict)        # look name -> {template: (app, app_name)}
 for p in parts.values():
-    render[p["look"]][p["template"]] = (p["app"], p["app_name"])
+    if p["template"] in looks_by_t:    # kept templates only (excluded ones must not show up as "also on")
+        render[p["look"]][p["template"]] = (p["app"], p["app_name"])
 
 names = {t: {p["look"] for p in looks_by_t[t]} for t in looks_by_t}
 
 
-def canon_key(t):
-    """Which of two identical sets is the main one: open-world entity templates first, then more looks, then more generic records, then more records,
-    then the plain (non-ep1-prefixed) open-world name."""
-    rs = by_t[t]
-    return ("\\characters\\entities\\" not in t, -len(names.get(t, ())), -sum(1 for r in rs if r["prefix_type"] == "generic"), -len(rs), setname(t))
+def canon_key(t, f):
+    """Which of two identical sets is the faction's main one: open-world entity templates first, then more looks,
+    then more generic records, then more records, then the name."""
+    rs = f_recs(t, f)
+    return ("\\characters\\entities\\" not in t, -len(names.get(t, ())),
+            -sum(1 for r in rs if r["prefix_type"] == "generic"), -len(rs), setname(t))
 
 
-same_as = {}
-for t in looks_by_t:
-    best = None
-    for o in looks_by_t:
-        if o == t or not names[t] or not names[t] <= names[o]:
-            continue
-        if all(render[n][t] == render[n][o] for n in names[t]) and canon_key(o) < canon_key(t):
-            if best is None or canon_key(o) < canon_key(best):
-                best = o
-    if best:
-        same_as[t] = best
-for t in list(same_as):             # follow chains to the final main set
-    seen = {t}
-    while same_as[t] in same_as and same_as[t] not in seen:
-        seen.add(same_as[t])
-        same_as[t] = same_as[same_as[t]]
+# duplicates are judged inside one faction: only templates that faction's records use count
+same_as = collections.defaultdict(dict)        # faction -> {template: main template}
+for f in {r["faction"] for r in recs}:
+    ts = [t for t in looks_by_t if f_recs(t, f)]
+    for t in ts:
+        best = None
+        for o in ts:
+            if o == t or not names[t] or not names[t] <= names[o]:
+                continue
+            if all(render[n][t] == render[n][o] for n in names[t]) and canon_key(o, f) < canon_key(t, f):
+                if best is None or canon_key(o, f) < canon_key(best, f):
+                    best = o
+        if best:
+            same_as[f][t] = best
+    for t in list(same_as[f]):         # follow chains to the final main set
+        seen = {t}
+        while same_as[f][t] in same_as[f] and same_as[f][t] not in seen:
+            seen.add(same_as[f][t])
+            same_as[f][t] = same_as[f][same_as[f][t]]
 
-# faces (head + skin): grouped per faction for the summary; ids are numbered across all corps below
+# rows: one per faction using the template x look. Faces (head + skin) grouped per faction for the summary; ids are
+# numbered across all corps below
 rows = []
 for t in sorted(looks_by_t):
-    for p in sorted(looks_by_t[t], key=lambda p: p["look"]):
-        rows.append((t, p, look_faction(p["look"], t)))
+    for f in t_factions(t):
+        for p in sorted(looks_by_t[t], key=lambda p: p["look"]):
+            rows.append((t, p, f))
 per_f = collections.defaultdict(set)
 for t, p, f in rows:
     k = faces.get(t + "|" + p["look"])
@@ -142,6 +207,24 @@ for t, p, f in rows:
 # on gang__ep1_civilianguard_ma), and GR Spawn Studio's face filter works per template. An id = one head + skin.
 all_faces = sorted({k for ks in per_f.values() for k in ks})
 fid = {(f, k): f"A{n}" for n, k in enumerate(all_faces, start=1) for f in per_f}
+# Base head (2026-12-16, RedFalcon via ACM): a head .mesh sits in a folder named for the base head shape
+# (...\h0_001_ma_c__basehead\h0_001_ma_c__cyberware2.mesh); the meshes in one folder look like sub-forms (cyberware
+# variants) of that one head. auto_base_face_id = base head folder + skin, numbered B1.. across all corps, to compare
+# with auto_face_id (head mesh + skin).
+def base_head(p):
+    h = p.get("head") or ""
+    return h.split("\\")[-2] if h.count("\\") >= 1 else ""
+
+
+all_base = sorted({(base_head(p), faces[t + "|" + p["look"]][1]) for t, p, f in rows
+                   if (t + "|" + p["look"]) in faces and base_head(p)})
+bid = {k: f"B{n}" for n, k in enumerate(all_base, start=1)}
+for key, why in merged_out.items():     # e.g. Biotechnica's copy of a Militech look marked "Do Not Use - Militech"
+    if key not in label:
+        removed.setdefault(key, why)
+shown = label                           # (record faction, look_set, look) -> RedFalcon's faction label
+n_all = len(rows)
+rows = [x for x in rows if (x[2], setname(x[0]), x[1]["look"]) not in removed]     # ids above stay stable
 fcount = collections.Counter(faces[t + "|" + p["look"]] for t, p, f in rows if (t + "|" + p["look"]) in faces)
 
 
@@ -154,46 +237,62 @@ def chrome(p, head):
     return len(seen)
 
 
-def review_of(t, p):
-    """Whole set identical to a main set -> 'duplicate of'; else this look renders the same on a better set -> 'same
-    look as on'. Either way RedFalcon fills levels on the main row only."""
-    if t in same_as:
-        return "duplicate of " + setname(same_as[t])
-    better = [o for o in render[p["look"]] if o != t and render[p["look"]][o] == (p["app"], p["app_name"])
-              and canon_key(o) < canon_key(t)]
+def review_of(t, p, f):
+    """Within the row's faction: whole set identical to a main set -> 'duplicate of'; else this look renders the same
+    on a better set of the same faction -> 'same look as on'. Either way levels go on the main row only."""
+    if t in same_as[f]:
+        return "duplicate of " + setname(same_as[f][t])
+    better = [o for o in render[p["look"]] if o != t and f_recs(o, f)
+              and render[p["look"]][o] == (p["app"], p["app_name"]) and canon_key(o, f) < canon_key(t, f)]
     if better:
-        o = min(better, key=canon_key)
-        return "same look as on " + setname(same_as.get(o, o))
+        o = min(better, key=lambda o: canon_key(o, f))
+        return "same look as on " + setname(same_as[f].get(o, o))
     return ""
 
 
 wb = openpyxl.Workbook()
 ws = wb.active
 ws.title = "corp_appearances"
-H = ["faction", "appearance", "look_set", "body", "find_in_studio", "records_that_can_wear_it", *USER, "auto_face_id",
-     "head_mesh", "skin", "same_face_looks", "cyberware_parts", "name_also_on", "renders_same_there", "review", "template_path"]
+# column order: RedFalcon's existing order, generated columns he doesn't have yet appended (user columns default
+# after records_that_can_wear_it on a first run)
+if old_hdr:
+    H = [h for h in old_hdr if h in GEN or h in USER]
+    for i, h in enumerate(GEN):        # a new generated column goes right after the one before it in GEN
+        if h not in H:
+            prev = [g for g in GEN[:i] if g in H]
+            H.insert(H.index(prev[-1]) + 1 if prev else len(H), h)
+else:
+    H = GEN[:6] + USER + GEN[6:]
 ws.append(H)
-order = ["Arasaka", "Militech", "KangTao", "UnaffiliatedCorpo", "TraumaTeam", "NetWatch", "Zetatech", "Biotechnica",
-         "Shared"]
-rows.sort(key=lambda x: (order.index(x[2]) if x[2] in order else 99, setname(x[0]), x[1]["look"]))
+order = ["Arasaka", "Militech", "KangTao", "UnaffiliatedCorpo", "TraumaTeam", "NetWatch", "Zetatech"]
+
+
+def lab(x):
+    return shown.get((x[2], setname(x[0]), x[1]["look"]), x[2])
+
+
+rows.sort(key=lambda x: (order.index(lab(x)) if lab(x) in order else 99, lab(x), x[2], setname(x[0]), x[1]["look"]))
 for t, p, f in rows:
     ls = setname(t)
     k = faces.get(t + "|" + p["look"])
-    others = [o for o in render[p["look"]] if o != t]
+    others = [o for o in render[p["look"]] if o != t and f_recs(o, f)]      # same faction only
     same = ["yes" if render[p["look"]][o] == (p["app"], p["app_name"]) else "no" for o in others]
-    rec = pick_record(t)
-    u = kept.get((ls, p["look"]), {})
-    ws.append([f, p["look"], ls, body_of(p["look"], t),
-               f"Corp record > {rec['faction']} > {rec['record']}" if rec else "", len(by_t[t]),
-               *[u.get(h) for h in USER],
-               fid.get((f, k), "") if k else "", k[0] if k else "", k[1] if k else "",
-               fcount.get(k, "") if k else "", chrome(p, k[0]) if k else "",
-               ", ".join(setname(o) for o in others), ", ".join(same),
-               review_of(t, p), t])
+    rec = pick_record(t, f)
+    u = kept.get((f, ls, p["look"])) or {}
+    gen = {"faction": shown.get((f, ls, p["look"]), f), "appearance": p["look"], "look_set": ls, "body": body_of(p["look"], t),
+           "find_in_studio": f, "find_in_studio2": rec["record"] if rec else "",
+           "records_that_can_wear_it": len(f_recs(t, f)),
+           "auto_face_id": fid.get((f, k), "") if k else "", "head_mesh": k[0] if k else "",
+           "base_head": base_head(p) if k else "",
+           "auto_base_face_id": bid.get((base_head(p), k[1]), "") if k else "",
+           "skin": k[1] if k else "", "same_face_looks": fcount.get(k, "") if k else "",
+           "cyberware_parts": chrome(p, k[0]) if k else "", "name_also_on": ", ".join(setname(o) for o in others),
+           "renders_same_there": ", ".join(same), "review": review_of(t, p, f), "template_path": t}
+    ws.append([gen[h] if h in gen else u.get(h) for h in H])
 tab = Table(displayName="CorpLooks", ref=f"A1:{openpyxl.utils.get_column_letter(len(H))}{ws.max_row}")
 tab.tableStyleInfo = TableStyleInfo(name="TableStyleMedium2", showRowStripes=True)
 ws.add_table(tab)
-ws.freeze_panes = "C2"
+ws.freeze_panes = old_freeze or "C2"
 
 # LookSets
 ws2 = wb.create_sheet("LookSets")
@@ -211,24 +310,37 @@ for t in sorted(set(by_t) | set(looks_by_t), key=lambda t: (t_factions(t), setna
     rs = by_t[t]
     ws2.append([setname(t), ", ".join(t_factions(t)), body_of("", t), t, len(names.get(t, ())),
                 sum(1 for p in looks_by_t[t] if (t + "|" + p["look"]) in faces), len(rs),
-                sum(1 for r in rs if r["prefix_type"] == "generic"), "; ".join(shares), setname(same_as[t]) if t in same_as else "",
+                sum(1 for r in rs if r["prefix_type"] == "generic"), "; ".join(shares),
+                "; ".join(f"{f}: {setname(same_as[f][t])}" for f in t_factions(t) if t in same_as[f]),
                 ", ".join(sorted(r["record"] for r in rs)[:6]) + (" ..." if len(rs) > 6 else "")])
 
 ws3 = wb.create_sheet("Records")
-ws3.append(["faction", "record", "body", "kind", "rarity", "prefix_type", "location", "plain_twin", "look_set", "template_path"])
+ws3.append(["faction", "tweakdb_faction", "record", "body", "kind", "rarity", "prefix_type", "location", "plain_twin", "look_set", "template_path"])
 for r in sorted(recs, key=lambda r: (r["faction"], r["record"])):
-    ws3.append([r["faction"], r["record"], body_of(r["record"], r["entity_template"], r["kind"]), r["kind"], r["rarity"], r["prefix_type"], r["location"], r["plain_twin"],
+    ws3.append([r["faction"], r["tweakdb_faction"], r["record"], body_of(r["record"], r["entity_template"], r["kind"]), r["kind"], r["rarity"], r["prefix_type"], r["location"], r["plain_twin"],
                 setname(r["entity_template"]), r["entity_template"]])
 for w in (ws2, ws3):
     w.auto_filter.ref = w.dimensions
     w.freeze_panes = "B2"
 for w in wb.worksheets:
     for col in w.columns:
+        if w is ws and old_width.get(col[0].value):
+            w.column_dimensions[col[0].column_letter].width = old_width[col[0].value]
+            continue
         n = max(len(str(c.value or "")) for c in col[:200])
         w.column_dimensions[col[0].column_letter].width = min(max(10, n + 2), 60)
 wb.save(XLSX)
+with open(REMOVED_CSV, "w", newline="", encoding="utf-8-sig") as fh:
+    w_ = csv.writer(fh)
+    w_.writerow(["record_faction", "look_set", "appearance", "reason"])
+    for (f, ls, a), why in sorted(removed.items(), key=lambda x: tuple(str(v) for v in x[0])):
+        w_.writerow([f, ls, a, why])
+print(f"{n_all - len(rows)} ruled-out rows left out ({len(removed)} in {REMOVED_CSV.name}); "
+      f"{len(all_faces)} faces (head mesh + skin) -> {len(all_base)} base faces (base head + skin)")
 print(f"{len(rows)} looks on {len(looks_by_t)} sets, {sum(1 for t, p, f in rows if (t + '|' + p['look']) in faces)} "
-      f"with a face; kept user columns on {sum(1 for t, p, f in rows if (setname(t), p['look']) in kept)} -> {XLSX.name}")
+      f"with a face; user columns {USER}: {len(kept)} filled rows kept, "
+      f"{sum(1 for k, v in label.items() if v != k[0])} relabelled -> "
+      f"{XLSX.name}")
 for f in order:
     if per_f.get(f):
         print(f"   {f:18} {sum(1 for x in rows if x[2] == f):4} looks  {len(per_f[f]):4} faces")
