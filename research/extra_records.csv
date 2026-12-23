@@ -1,0 +1,4 @@
+faction,record,kind,rarity,reaction_preset,prefix_type,prefix,location,plain_twin,twin_same_template,generic,entity_template,has_weapon,excluded,tweakdb_affiliation,sighting,amm_looks
+TraumaTeam,trauma_team_pilot,non-combat,Normal,NoReaction,media,trauma_team,,,,,base\media\characters\trauma_team_pilot.ent,yes,,Unaffiliated,N54 news (AMM: Pilot Trauma),
+TraumaTeam,trauma_team_paramedic,non-combat,Normal,NoReaction,media,trauma_team,,,,,base\media\characters\trauma_team_paramedic.ent,yes,,Unaffiliated,N54 news (AMM: Trauma Team Medic),
+TraumaTeam,q101_pilot,non-combat,Normal,NoReaction,quest (q),q101,,,,,base\quest\main_quests\part1\q101\characters\q101_militech_pilot.ent,no,,Militech,q101 main quest (AMM: Trauma Team Pilot),

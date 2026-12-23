@@ -23,6 +23,13 @@ parts = json.load(open(HERE / "faces" / "looks_parts.json", encoding="utf-8"))
 faces = {k: tuple(v) for k, v in json.load(open(HERE / "faces" / "face_keys.json", encoding="utf-8")).items()}
 recs = [r for r in csv.DictReader(open(HERE / "corp_records.csv", encoding="utf-8-sig"))
         if r["kind"] != "non-combat" and r["entity_template"].endswith(".ent") and not r.get("excluded")]
+# Cyberpsycho sighting NPCs (add_psycho_records.py, 2026-12-18): every row, combat or not
+if (HERE / "psycho_records.csv").is_file():
+    recs += [r for r in csv.DictReader(open(HERE / "psycho_records.csv", encoding="utf-8-sig")) if r["entity_template"].endswith(".ent")]
+# Hand-added records (extra_records.csv, 2026-12-19): e.g. the N54 news Trauma Team pilot/paramedic AMM lists
+# (Unaffiliated + NoReaction in TweakDB, so the corp survey never saw them). Every row, combat or not.
+if (HERE / "extra_records.csv").is_file():
+    recs += [r for r in csv.DictReader(open(HERE / "extra_records.csv", encoding="utf-8-sig")) if r["entity_template"].endswith(".ent")]
 # Factions the mod treats as another (RedFalcon 2026-12-17: "Biotechnica is guarded by Militech ... treat them as a
 # part of Militech"). Keep in step with GRSpawnStudio/build/make_data.py FACTION_AS. The Records sheet keeps the
 # TweakDB faction in tweakdb_faction.
@@ -70,6 +77,7 @@ def ruled_out(d):
 
 # keep RedFalcon's columns (values, order, widths, frozen pane) from an earlier run
 kept, label, old_hdr, old_width, old_freeze, merged_out = {}, {}, [], {}, None, {}
+oldskin, oldbody = {}, {}
 if XLSX.is_file():
     shutil.copyfile(XLSX, HERE / "backups" / "corp_appearances.prev.xlsx")
     ws = openpyxl.load_workbook(XLSX)["corp_appearances"]
@@ -90,6 +98,13 @@ if XLSX.is_file():
             continue
         f_ = str(d.get("faction") or "").strip()
         label[key] = FACTION_AS.get(f_, f_) or key[0]
+        # skin (2026-12-18): RedFalcon replaced every "default" by hand (N/A for full helmets), so a filled skin
+        # cell is theirs from now on; the generated value only fills blank cells
+        if d.get("skin") not in (None, ""):
+            oldskin[key] = d.get("skin")
+        # body (2026-12-19): RedFalcon fixed every Unknown body by hand, so a filled body cell is theirs too
+        if d.get("body") not in (None, "", "Unknown"):
+            oldbody[key] = d.get("body")
         vals = {h: d.get(h) for h in USER}
         if any(v not in (None, "") for v in vals.values()):
             kept[key] = vals
@@ -110,10 +125,13 @@ for r in recs:
 # Body, same rules as GR Spawn Studio's Body dropdown (GRSpawnStudio/build/make_data.py corp_body; keep the two in
 # step): manual override, robot template / record, then the body code in the look or record name, then the template
 # name, then the most common code among the template's looks.
-BODY = {"ma": "Man", "mah": "Man", "mm": "Man", "mb": "Big man", "mba": "Big man", "wa": "Woman", "wb": "Big woman",
+BODY = {"ma": "Man", "mah": "Man", "mm": "Massive Man", "mb": "Big man", "mba": "Big man", "wa": "Woman", "wb": "Big woman",
         "wba": "Big woman"}
 BODY_RE = r"(?:^|_)(mba|wba|mah|mm|mb|wb|ma|wa)(?:_|$)"
-BODY_OVERRIDE = {"oda": "Man", "cyberninja_oda": "Man"}   # template stem -> body (RedFalcon: "oda is ma")
+BODY_OVERRIDE = {"oda": "Man", "cyberninja_oda": "Man",   # template stem -> body (RedFalcon: "oda is ma")
+                 # RedFalcon 2026-12-19: bodies they set in the sheet for these Trauma Team sets
+                 "q101_militech_pilot": "Man", "sq024_tt": "Woman", "trauma_team_paramedic": "Man", "trauma_team_pilot": "Woman",
+                 "mq030_cyberpsycho": "Man", "sq012_assassin": "Man"}
 look_body = collections.defaultdict(collections.Counter)
 for r in csv.DictReader(open(HERE / "corp_template_looks.csv", encoding="utf-8-sig")):
     m = re.search(BODY_RE, r["appearance"])
@@ -198,15 +216,52 @@ for t in sorted(looks_by_t):
     for f in t_factions(t):
         for p in sorted(looks_by_t[t], key=lambda p: p["look"]):
             rows.append((t, p, f))
+# 2026-12-18 (RedFalcon: "generate from my skin colors"): a face = head mesh + RedFalcon's skin where they filled one
+# (helmet / n/a = one value: no skin shows), else the generated skin. SKIN_SAID = skins they gave in chat, for every
+# row of that look.
+SKIN_SAID = {"special__cyberpsycho_ma_ma_wat_nid_03": "01_ca_pale"}
+
+
+def norm_skin(v):
+    v = str(v).strip()
+    return "n/a" if v.lower() in ("n/a", "na", "helmet", "none") else v
+
+
+def user_skin(t, p, f):
+    return SKIN_SAID.get(p["look"]) or oldskin.get((f, setname(t), p["look"]))
+
+
+def fkey(t, p, f):
+    k = faces.get(t + "|" + p["look"])
+    if not k:
+        return None
+    u = user_skin(t, p, f)
+    return (k[0], norm_skin(u)) if u else tuple(k)
+
+
 per_f = collections.defaultdict(set)
 for t, p, f in rows:
-    k = faces.get(t + "|" + p["look"])
+    k = fkey(t, p, f)
     if k:
         per_f[f].add(k)
 # One numbering across all corps (2026-12-16): per-faction ids clashed on templates mixing factions (A48 was two people
 # on gang__ep1_civilianguard_ma), and GR Spawn Studio's face filter works per template. An id = one head + skin.
 all_faces = sorted({k for ks in per_f.values() for k in ks})
-fid = {(f, k): f"A{n}" for n, k in enumerate(all_faces, start=1) for f in per_f}
+# Stable numbers (2026-12-18): faces/auto_ids.json remembers "head|skin" -> A number and "base head|skin" -> B number, so
+# a rebuild (new looks, a skin RedFalcon changed) doesn't renumber the faces already seen; new faces get the next number.
+# Seeded from the sheet as it was before the user-skin change (seed_auto_ids in NOTES).
+ID_FILE = HERE / "faces" / "auto_ids.json"
+ids = json.load(open(ID_FILE, encoding="utf-8")) if ID_FILE.is_file() else {"A": {}, "B": {}}
+
+
+def stable(kind, key):
+    m = ids[kind]
+    if key not in m:
+        m[key] = max(m.values(), default=0) + 1
+    return f"{kind}{m[key]}"
+
+
+fid = {(f, k): stable("A", k[0] + "|" + k[1]) for k in all_faces for f in per_f}
 # Base head (2026-12-16, RedFalcon via ACM): a head .mesh sits in a folder named for the base head shape
 # (...\h0_001_ma_c__basehead\h0_001_ma_c__cyberware2.mesh); the meshes in one folder look like sub-forms (cyberware
 # variants) of that one head. auto_base_face_id = base head folder + skin, numbered B1.. across all corps, to compare
@@ -216,16 +271,25 @@ def base_head(p):
     return h.split("\\")[-2] if h.count("\\") >= 1 else ""
 
 
-all_base = sorted({(base_head(p), faces[t + "|" + p["look"]][1]) for t, p, f in rows
-                   if (t + "|" + p["look"]) in faces and base_head(p)})
-bid = {k: f"B{n}" for n, k in enumerate(all_base, start=1)}
+all_base = sorted({(base_head(p), fkey(t, p, f)[1]) for t, p, f in rows
+                   if fkey(t, p, f) and base_head(p)})
+bid = {k: stable("B", k[0] + "|" + k[1]) for k in all_base}
+json.dump(ids, open(ID_FILE, "w", encoding="utf-8"), indent=0, sort_keys=True)
 for key, why in merged_out.items():     # e.g. Biotechnica's copy of a Militech look marked "Do Not Use - Militech"
     if key not in label:
         removed.setdefault(key, why)
 shown = label                           # (record faction, look_set, look) -> RedFalcon's faction label
 n_all = len(rows)
 rows = [x for x in rows if (x[2], setname(x[0]), x[1]["look"]) not in removed]     # ids above stay stable
-fcount = collections.Counter(faces[t + "|" + p["look"]] for t, p, f in rows if (t + "|" + p["look"]) in faces)
+# Cyberpsycho records list the looks AMM gives each NPC (psycho_records.csv amm_looks, 2026-12-18): on those templates
+# the Cyberpsycho block keeps only those looks (a shared template otherwise brings dozens of unrelated ones)
+amm_ok = collections.defaultdict(set)
+for r in recs:
+    if r.get("amm_looks"):
+        amm_ok[(r["entity_template"], r["faction"])].update(r["amm_looks"].split(";"))
+rows = [x for x in rows if (x[0], x[2]) not in amm_ok or x[1]["look"] in amm_ok[(x[0], x[2])]
+        or re.search(r"psycho|cyberjunk", x[1]["look"], re.I)]      # a psycho look stays even if AMM skips it
+fcount = collections.Counter(fkey(t, p, f) for t, p, f in rows if fkey(t, p, f))
 
 
 def chrome(p, head):
@@ -250,9 +314,20 @@ def review_of(t, p, f):
     return ""
 
 
-wb = openpyxl.Workbook()
-ws = wb.active
-ws.title = "corp_appearances"
+# 2026-12-18: update RedFalcon's workbook in place so his own extra sheets (e.g. the Look Style pivot "Sheet1") survive;
+# only the three generated sheets are replaced, at the same positions.
+GEN_SHEETS = ("corp_appearances", "LookSets", "Records")
+if XLSX.is_file():
+    wb = openpyxl.load_workbook(XLSX)
+    pos = {n: wb.sheetnames.index(n) for n in GEN_SHEETS if n in wb.sheetnames}
+    for n in pos:
+        del wb[n]
+    ws = wb.create_sheet("corp_appearances", pos.get("corp_appearances", 0))
+else:
+    pos = {}
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = "corp_appearances"
 # column order: RedFalcon's existing order, generated columns he doesn't have yet appended (user columns default
 # after records_that_can_wear_it on a first run)
 if old_hdr:
@@ -274,18 +349,18 @@ def lab(x):
 rows.sort(key=lambda x: (order.index(lab(x)) if lab(x) in order else 99, lab(x), x[2], setname(x[0]), x[1]["look"]))
 for t, p, f in rows:
     ls = setname(t)
-    k = faces.get(t + "|" + p["look"])
+    k = fkey(t, p, f)
     others = [o for o in render[p["look"]] if o != t and f_recs(o, f)]      # same faction only
     same = ["yes" if render[p["look"]][o] == (p["app"], p["app_name"]) else "no" for o in others]
     rec = pick_record(t, f)
     u = kept.get((f, ls, p["look"])) or {}
-    gen = {"faction": shown.get((f, ls, p["look"]), f), "appearance": p["look"], "look_set": ls, "body": body_of(p["look"], t),
+    gen = {"faction": shown.get((f, ls, p["look"]), f), "appearance": p["look"], "look_set": ls, "body": oldbody.get((f, ls, p["look"])) or body_of(p["look"], t),
            "find_in_studio": f, "find_in_studio2": rec["record"] if rec else "",
            "records_that_can_wear_it": len(f_recs(t, f)),
            "auto_face_id": fid.get((f, k), "") if k else "", "head_mesh": k[0] if k else "",
            "base_head": base_head(p) if k else "",
            "auto_base_face_id": bid.get((base_head(p), k[1]), "") if k else "",
-           "skin": k[1] if k else "", "same_face_looks": fcount.get(k, "") if k else "",
+           "skin": user_skin(t, p, f) or (k[1] if k else ""), "same_face_looks": fcount.get(k, "") if k else "",
            "cyberware_parts": chrome(p, k[0]) if k else "", "name_also_on": ", ".join(setname(o) for o in others),
            "renders_same_there": ", ".join(same), "review": review_of(t, p, f), "template_path": t}
     ws.append([gen[h] if h in gen else u.get(h) for h in H])
@@ -295,7 +370,7 @@ ws.add_table(tab)
 ws.freeze_panes = old_freeze or "C2"
 
 # LookSets
-ws2 = wb.create_sheet("LookSets")
+ws2 = wb.create_sheet("LookSets", pos.get("LookSets"))
 ws2.append(["look_set", "factions", "body", "template_path", "looks", "looks_with_face", "records", "generic_records",
             "shares_names_with", "same_as", "example_records"])
 for t in sorted(set(by_t) | set(looks_by_t), key=lambda t: (t_factions(t), setname(t))):
@@ -314,7 +389,7 @@ for t in sorted(set(by_t) | set(looks_by_t), key=lambda t: (t_factions(t), setna
                 "; ".join(f"{f}: {setname(same_as[f][t])}" for f in t_factions(t) if t in same_as[f]),
                 ", ".join(sorted(r["record"] for r in rs)[:6]) + (" ..." if len(rs) > 6 else "")])
 
-ws3 = wb.create_sheet("Records")
+ws3 = wb.create_sheet("Records", pos.get("Records"))
 ws3.append(["faction", "tweakdb_faction", "record", "body", "kind", "rarity", "prefix_type", "location", "plain_twin", "look_set", "template_path"])
 for r in sorted(recs, key=lambda r: (r["faction"], r["record"])):
     ws3.append([r["faction"], r["tweakdb_faction"], r["record"], body_of(r["record"], r["entity_template"], r["kind"]), r["kind"], r["rarity"], r["prefix_type"], r["location"], r["plain_twin"],
@@ -322,13 +397,21 @@ for r in sorted(recs, key=lambda r: (r["faction"], r["record"])):
 for w in (ws2, ws3):
     w.auto_filter.ref = w.dimensions
     w.freeze_panes = "B2"
-for w in wb.worksheets:
+for w in (ws, ws2, ws3):
     for col in w.columns:
         if w is ws and old_width.get(col[0].value):
             w.column_dimensions[col[0].column_letter].width = old_width[col[0].value]
             continue
         n = max(len(str(c.value or "")) for c in col[:200])
         w.column_dimensions[col[0].column_letter].width = min(max(10, n + 2), 60)
+# his pivots read the look sheet: point them at its new size and refresh when Excel opens the file
+last = f"A1:{openpyxl.utils.get_column_letter(len(H))}{ws.max_row}"
+for w in wb.worksheets:
+    for pt in getattr(w, "_pivots", []):
+        src = pt.cache.cacheSource.worksheetSource if pt.cache.cacheSource else None
+        if src is not None and src.sheet == "corp_appearances" and src.ref:
+            src.ref = last
+        pt.cache.refreshOnLoad = True
 wb.save(XLSX)
 with open(REMOVED_CSV, "w", newline="", encoding="utf-8-sig") as fh:
     w_ = csv.writer(fh)

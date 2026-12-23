@@ -15,7 +15,7 @@ GAME = r"H:\SteamLibrary\steamapps\common\Cyberpunk 2077\archive\pc"
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "faces"
 OUT.mkdir(exist_ok=True)
-EXT = Path(r"C:\TEMP\ctf_faces_ext")
+EXT = Path(r"H:\TEMP\ctf_faces_ext")   # moved off C: 2026-12-18 (C: was full); outside OneDrive
 
 
 def v(x):
@@ -58,6 +58,13 @@ def load(p):
 # 1. templates
 rows = [r for r in csv.DictReader(open(HERE / "corp_records.csv", encoding="utf-8-sig"))
         if r["kind"] != "non-combat" and r["entity_template"].endswith(".ent")]
+# Cyberpsycho sighting NPCs (add_psycho_records.py, 2026-12-18): every row, combat or not
+if (HERE / "psycho_records.csv").is_file():
+    rows += [r for r in csv.DictReader(open(HERE / "psycho_records.csv", encoding="utf-8-sig")) if r["entity_template"].endswith(".ent")]
+# Hand-added records (extra_records.csv, 2026-12-19): e.g. the N54 news Trauma Team pilot/paramedic AMM lists
+# (Unaffiliated + NoReaction in TweakDB, so the corp survey never saw them). Every row, combat or not.
+if (HERE / "extra_records.csv").is_file():
+    rows += [r for r in csv.DictReader(open(HERE / "extra_records.csv", encoding="utf-8-sig")) if r["entity_template"].endswith(".ent")]
 templates = sorted({r["entity_template"] for r in rows})
 ok_t = extract(templates, "templates")
 
@@ -115,8 +122,14 @@ def real_head(levels):
     heads = [p for lvl in levels for p in lvl if is_head(p)]
     stems = {stem(p) for p in heads}
     heads = [p for p in heads if not any(stem(p) != s and stem(p).startswith(s + "_") for s in stems)]
-    specific = [p for p in heads if "basehead" not in p[2].lower()]
-    return (specific or heads or [None])[0]
+    # 2026-12-18: a chrome / visor / scar add-on piece in an h0_ folder isn't the face (h0_133_..._cyberware_neck beat
+    # the real h0_134_ma_a__arasaka_agent; h0_001_ma_c__cyberware2 beat cyberhead2). Rank: no add-on word first, then
+    # a named skin (add-ons only have "default"), then not a basehead, then the original order.
+    addon = re.compile(r"cyberware|visor|scars|neck|_dec|tattoo|makeup")
+    if not heads:
+        return None
+    return sorted(heads, key=lambda p: (bool(addon.search(stem(p))), (p[3] or "default") == "default",
+                                        "basehead" in p[2].lower(), heads.index(p)))[0]
 
 
 parts = {}

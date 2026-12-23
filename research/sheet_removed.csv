@@ -155,6 +155,79 @@ Arasaka,service__municipial_ma,service__municipal_ma_garbage_collector_02,Duplic
 Arasaka,service__municipial_ma,service__municipal_ma_garbage_collector_03,Duplicate = yes
 Arasaka,service__municipial_ma,service__municipal_ma_garbage_collector_04,Duplicate = yes
 Arasaka,service__municipial_ma,service__municipal_ma_hazmat_forensic_01,Duplicate = yes
+Cyberpsycho,ma_bls_ina_07_psycho,royce_dead,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_cedric_psycho,special__cyberpsycho_ma_ma_cct_dtn_03,Duplicate = yes
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma__q001__first_scavenger,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_elite__lvl2_01,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_elite__lvl2_02,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_elite__lvl2_03,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_elite__lvl2_04,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_fast__lvl2_01,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_fast__lvl2_02,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_fast__lvl2_03,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_fast__lvl2_04,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grenadier__lvl2_01,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grenadier__lvl2_02,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grenadier__lvl2_03,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grenadier__lvl2_04,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl1_01,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl1_02,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl1_03,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl1_04,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl1_05,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl1_06,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl2_01,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl2_02,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl2_03,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl2_04,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl2_05,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl2_06,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl3_01,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl3_02,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl3_03,Do Not Use
+Cyberpsycho,ma_cct_dtn_03_scavenger_drivers,gang__scavenger_ma_grunt__lvl3_04,Do Not Use
+Cyberpsycho,ma_hey_spr_04_ent_psycho,gang__maelstrom_wa_fast__lvl3_01,Do Not Use
+Cyberpsycho,ma_hey_spr_04_ent_psycho,gang__maelstrom_wa_fast__lvl3_02,Do Not Use
+Cyberpsycho,ma_hey_spr_04_ent_psycho,gang__maelstrom_wa_fast__lvl3_03,Do Not Use
+Cyberpsycho,ma_hey_spr_04_ent_psycho,special__cyberpsycho_wa_ma_bls_ina_se1_07,Duplicate = yes
+Cyberpsycho,ma_hey_spr_04_ent_psycho,special__cyberpsycho_wa_ma_hey_spr_04,Duplicate = yes
+Cyberpsycho,ma_hey_spr_04_ent_psycho,special__cyberpsycho_wa_ma_std_arr_06,Duplicate = yes
+Cyberpsycho,ma_hey_spr_04_ent_psycho,special__cyberpsycho_wa_ma_wat_kab_08_major,Duplicate = yes
+Cyberpsycho,ma_hey_spr_04_ent_psycho,special__cyberpsycho_wa_ma_wat_nid_15,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,corpo__militech_mb_enforcer__lvl3_01,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,corpo__militech_mb_enforcer__lvl3_02,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,corpo__militech_mb_enforcer__lvl3_03,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_loc_ma_wat_kab_02,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_loc_ma_wat_kab_08,Do Not Use
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_bls_ina_se1_08,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_bls_ina_se1_22,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_cct_dtn_03,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_cct_dtn_07,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_hey_spr_06,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_pac_cvi_08,Do Not Use
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_std_rcr_11,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_wat_lch_06,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_wat_nid_03,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_wat_nid_22,Duplicate = yes
+Cyberpsycho,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_mb_ma_pac_cvi_08,Duplicate = yes
+Cyberpsycho,ma_wat_kab_02_cyberpsycho,special__cyberpsycho_ma_loc_ma_wat_kab_02,Duplicate = yes
+Cyberpsycho,ma_wat_kab_08_cyberpsycho,special__cyberpsycho_wa_ma_wat_kab_08_major,Duplicate = yes
+Cyberpsycho,ma_wat_nid_15_ent_psycho,special__cyberpsycho_wa_ma_wat_nid_15,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_loc_ma_wat_kab_02,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_loc_ma_wat_kab_08,Do Not Use
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_bls_ina_se1_08,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_bls_ina_se1_22,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_cct_dtn_03,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_cct_dtn_07,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_hey_spr_06,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_pac_cvi_08,Do Not Use
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_std_rcr_11,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_wat_lch_06,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_wat_nid_03,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_ma,special__cyberpsycho_ma_ma_wat_nid_22,Duplicate = yes
+Cyberpsycho,special__cyberpsycho_mb,special__cyberpsycho_mb_ma_pac_cvi_08,Duplicate = yes
+Cyberpsycho,sq012_assassin,psycho_psycho_blades,Do Not Use
+Cyberpsycho,sq012_assassin,psycho_psycho_no_blades,Do Not Use
 KangTao,av_militech_griffin__basic_01_ep1,drone_destroyed,Duplicate = yes
 KangTao,av_militech_griffin__basic_01_ep1,militech_griffin__basic_griffin_arasaka_01,Duplicate = yes
 KangTao,av_militech_griffin__basic_01_ep1,militech_griffin__basic_griffin_police_01,Duplicate = yes
@@ -182,6 +255,10 @@ KangTao,corpo__kangtao_ma,corpo__kangtao_ma_ranger__lvl1_06,Duplicate = yes
 KangTao,q104_av_drone,militech_griffin__basic_griffin_destroyed_01,Do Not Use
 KangTao,q104_av_drone,militech_griffin__basic_griffin_kangtao_01,Duplicate = yes
 Militech,av_ep1_wyvern__basic_01,drone_destroyed,Duplicate = yes
+Militech,av_ep1_wyvern__basic_01,militech_wyvern__basic_ep1_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+Militech,av_ep1_wyvern__basic_01,militech_wyvern__basic_ep1_02,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+Militech,av_ep1_wyvern__basic_01,militech_wyvern__basic_muamar_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+Militech,av_ep1_wyvern__basic_01,militech_wyvern__basic_muamar_02,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
 Militech,av_militech_griffin__basic_01_ep1,drone_destroyed,Duplicate = yes
 Militech,av_militech_griffin__basic_01_ep1,militech_griffin__basic_griffin_arasaka_01,Duplicate = yes
 Militech,av_militech_griffin__basic_01_ep1,militech_griffin__basic_griffin_kangtao_01,Duplicate = yes
@@ -347,7 +424,11 @@ Militech,generic__security_mb,corpo__generic_mb_security__lvl2_01,Duplicate = ye
 Militech,generic__security_mb,corpo__generic_mb_security__lvl2_02,Duplicate = yes
 Militech,generic__security_mb,corpo__generic_mb_security__lvl2_03,Duplicate = yes
 Militech,generic__security_mb,corpo__generic_mb_security__lvl2_04,Duplicate = yes
+Militech,ma_wat_kab_02_cyberpsycho,special__cyberpsycho_ma_loc_ma_wat_kab_02,Duplicate = yes
+Militech,ma_wat_kab_08_cyberpsycho,special__cyberpsycho_wa_ma_wat_kab_08_major,Duplicate = yes
 Militech,mch_003__minotaur_ep1,mch_003__minotaur_arasaka_01,Duplicate = yes
+Militech,mch_003__minotaur_ep1,mch_003__minotaur_kurt,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+Militech,mch_003__minotaur_ep1,mch_003__minotaur_police_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
 Militech,service__worker_ma,service__worker_ma_arasaka_scientist_01,Duplicate = yes
 Militech,service__worker_ma,service__worker_ma_arasaka_scientist_02,Duplicate = yes
 Militech,service__worker_ma,service__worker_ma_arasaka_scientist_03,Duplicate = yes
@@ -384,6 +465,172 @@ Militech,sts_cct_dtn_04_security,corpo__militech_ma_recon__lvl3_02,Duplicate = y
 Militech,sts_cct_dtn_04_security,corpo__militech_ma_tech__lvl2_02,Duplicate = yes
 Militech,sts_cct_dtn_04_security,corpo__militech_ma_tech__lvl2_03,Duplicate = yes
 Militech,sts_cct_dtn_04_security,corpo__militech_ma_tech__lvl3_01,Duplicate = yes
+NCPD,av_militech_wyvern__basic_01_ep1,drone_destroyed,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_militech_wyvern__basic_01_ep1,militech_wyvern__basic_arasaka_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_militech_wyvern__basic_01_ep1,militech_wyvern__basic_militech_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_zetatech_octant__basic_01_ep1,drone_destroyed,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_arasaka_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_border_patrol_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_kang_tao_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_militech_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_traumateam_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_officer__lvl1_01,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_officer__lvl1_02,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_officer__lvl1_03,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_soldier__lvl2_01,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_soldier__lvl2_02,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_soldier__lvl2_03,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_soldier__lvl2_04,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_soldier__lvl2_05,Duplicate = yes
+NCPD,corpo__border_guards_ma,corpo__border_guards_ma_soldier__lvl2_06,Duplicate = yes
+NCPD,corpo__ep1_android_ma,corpo__android_ma_arasaka_droid__lvl2_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,corpo__ep1_android_ma,corpo__android_ma_kang_tao_droid__lvl2_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,corpo__ep1_android_ma,corpo__android_ma_maxtac_droid__lvl2_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,corpo__ep1_android_ma,corpo__android_ma_militech_droid__lvl2_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,corpo__ep1_android_ma,gang__android_ma_kangtao_droid__lvl2_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_01,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_02,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_03,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_04,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_05,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_06,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_07,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_09,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_10,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_11,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_12,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_13,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_14,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_15,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_16,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_17,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_18,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_19,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_20,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_01,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_02,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_03,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_04,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_05,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_06,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_07,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_08,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_09,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_10,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_11,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_12,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_13,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_14,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_15,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_16,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_17,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_18,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_19,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,citizen__corporat_ma_corporat_ma_20,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,service__municipal_ma_construction_worker_05,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,service__municipal_ma_delivery_driver_02,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,service__municipal_ma_hazmat_forensic_01,Duplicate = yes
+NCPD,corpo__ep1_civilianguard_ma,service__municipal_ma_municipal_ma_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_ranger__lvl1_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_ranger__lvl1_02,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_ranger__lvl1_03,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_ranger__lvl2_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_ranger__lvl2_02,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_ranger__lvl2_03,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_recon__lvl2_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_recon__lvl2_02,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_recon__lvl3_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_recon__lvl3_02,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_tech__lvl2_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_tech__lvl2_02,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_tech__lvl2_03,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_tech__lvl3_01,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_tech__lvl3_02,Duplicate = yes
+NCPD,corpo__ep1_militech_ma,corpo__militech_ma_tech__lvl3_03,Duplicate = yes
+NCPD,corpo__ep1_militech_mah,corpo__militech_mah_enforcer__lvl2_01,Duplicate = yes
+NCPD,corpo__ep1_militech_mah,corpo__militech_mah_enforcer__lvl2_02,Duplicate = yes
+NCPD,corpo__ep1_militech_mah,corpo__militech_mah_enforcer__lvl2_03,Duplicate = yes
+NCPD,corpo__ep1_militech_mah,corpo__militech_mah_soldier__lvl3_01,Duplicate = yes
+NCPD,corpo__ep1_militech_mah,corpo__militech_mah_soldier__lvl3_02,Duplicate = yes
+NCPD,corpo__ep1_militech_mb,corpo__militech_mb_enforcer__lvl3_01,Duplicate = yes
+NCPD,corpo__ep1_militech_mb,corpo__militech_mb_enforcer__lvl3_02,Duplicate = yes
+NCPD,corpo__ep1_militech_mb,corpo__militech_mb_enforcer__lvl3_03,Duplicate = yes
+NCPD,corpo__ep1_militech_mb,corpo__militech_mb_strongarms__lvl3_01,Duplicate = yes
+NCPD,corpo__ep1_militech_mb,corpo__militech_mb_strongarms__lvl3_02,Duplicate = yes
+NCPD,corpo__ep1_militech_mb,corpo__militech_mb_strongarms__lvl3_03,Duplicate = yes
+NCPD,corpo__ep1_ncpd_ma,max_tac_max_tac_soldier_01,Duplicate = yes
+NCPD,corpo__ep1_ncpd_ma,max_tac_max_tac_soldier_02,Duplicate = yes
+NCPD,corpo__ep1_ncpd_ma,max_tac_max_tac_soldier_03,Duplicate = yes
+NCPD,corpo__ep1_ncpd_ma,max_tac_max_tac_soldier_04,Duplicate = yes
+NCPD,corpo__ep1_ncpd_mb,corpo__ncpd_mb_hwp__lvl3_01,Duplicate = yes
+NCPD,corpo__ep1_ncpd_mb,corpo__ncpd_mb_hwp__lvl3_02,Duplicate = yes
+NCPD,corpo__ep1_ncpd_mb,corpo__ncpd_mb_ncpd_police_mb_03,Duplicate = yes
+NCPD,corpo__ep1_ncpd_mb,ncpd_police_mb_ncpd_police_mb_01,Duplicate = yes
+NCPD,corpo__ep1_ncpd_mb,ncpd_police_mb_ncpd_police_mb_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma__q003_intro_ncpd_policeman_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_biker_patrol__lvl3_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_biker_patrol__lvl3_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_biker_patrol__lvl3_03,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_constable__lvl1_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_constable__lvl1_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_constable__lvl1_03,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_constable__lvl1_04,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_constable__lvl1_05,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_constable__lvl1_06,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_enforcer__lvl2_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_enforcer__lvl2_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_enforcer__lvl3_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_enforcer__lvl3_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_inspector__lvl2_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_inspector__lvl2_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_inspector__lvl2_03,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_investigator__lvl3_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_investigator__lvl3_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_investigator__lvl3_03,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_ncpd_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_ncpd_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_ncpd_03,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_ncpd_04,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_ncpd_05,Duplicate = yes
+NCPD,corpo__ncpd_ma,corpo__ncpd_ma_ncpd_06,Duplicate = yes
+NCPD,corpo__ncpd_ma,max_tac_max_tac_soldier_01,Duplicate = yes
+NCPD,corpo__ncpd_ma,max_tac_max_tac_soldier_02,Duplicate = yes
+NCPD,corpo__ncpd_ma,max_tac_max_tac_soldier_03,Duplicate = yes
+NCPD,corpo__ncpd_ma,max_tac_max_tac_soldier_04,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa__q001__policewoman,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_01,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_02,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_03,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_04,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_05,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_06,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_07,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_08,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_09,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_investigator__lvl3_10,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_03,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_04,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_05,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_06,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_07,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_08,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_09,Duplicate = yes
+NCPD,corpo__ncpd_wa,corpo__ncpd_wa_ncpd_police_wa_10,Duplicate = yes
+NCPD,corpo__ncpd_wa,ncpd_police_wa_ncpd_police_wa_01,Duplicate = yes
+NCPD,corpo__ncpd_wa,ncpd_police_wa_ncpd_police_wa_02,Duplicate = yes
+NCPD,ma_pac_cvi_08_ent_psycho,corpo__militech_mb_enforcer__lvl3_01,Duplicate = yes
+NCPD,ma_pac_cvi_08_ent_psycho,corpo__militech_mb_enforcer__lvl3_02,Duplicate = yes
+NCPD,ma_pac_cvi_08_ent_psycho,corpo__militech_mb_enforcer__lvl3_03,Duplicate = yes
+NCPD,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_loc_ma_wat_kab_08,Do Not Use
+NCPD,ma_pac_cvi_08_ent_psycho,special__cyberpsycho_ma_ma_pac_cvi_08,Do Not Use
+NCPD,ma_wat_kab_02_ncpd,corpo__ncpd_ma_inspector__lvl2_03,Duplicate = yes
+NCPD,mch_003__minotaur_ep1,mch_003__minotaur_arasaka_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,mch_003__minotaur_ep1,mch_003__minotaur_kurt,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,mch_003__minotaur_ep1,mch_003__minotaur_militech_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
+NCPD,mq030_melisa,max_tac_wa__mq030__melisa_blades,Duplicate = yes
+NCPD,q301_border_ncpd_fa,corpo__ncpd_wa_ncpd_police_wa_08,Duplicate = yes
+NCPD,q301_border_ncpd_ma,corpo__ncpd_ma_investigator__lvl3_01,Duplicate = yes
+NCPD,q306_cloaked_hunter,max_tac_max_tac_soldier_04,Duplicate = yes
 NetWatch,av_militech_wyvern__basic_01_ep1,drone_destroyed,Duplicate = yes
 NetWatch,av_militech_wyvern__basic_01_ep1,militech_wyvern__basic_arasaka_01,Duplicate = yes
 NetWatch,av_militech_wyvern__basic_01_ep1,militech_wyvern__basic_militech_01,Duplicate = yes
@@ -457,6 +704,12 @@ NetWatch,corpo__generic_wa,corpo__generic_wa_shotgun_wa_03,Duplicate = yes
 NetWatch,corpo__generic_wa,corpo__generic_wa_sniper_01,Duplicate = yes
 NetWatch,corpo__generic_wa,corpo__generic_wa_sniper_02,Duplicate = yes
 NetWatch,corpo__generic_wa,corpo__generic_wa_sniper_03,Duplicate = yes
+NetWatch,corpo__netwatch_ma,corpo__netwatch_ma_agent_lvl1_01,Duplicate = yes
+NetWatch,corpo__netwatch_ma,corpo__netwatch_ma_agent_lvl1_02,Duplicate = yes
+NetWatch,corpo__netwatch_ma,corpo__netwatch_ma_agent_lvl1_03,Duplicate = yes
+NetWatch,corpo__netwatch_ma,corpo__netwatch_ma_agent_lvl1_04,Duplicate = yes
+NetWatch,corpo__netwatch_ma,corpo__netwatch_ma_agent_lvl2_01,Duplicate = yes
+NetWatch,corpo__netwatch_ma,corpo__netwatch_ma_agent_lvl2_02,Duplicate = yes
 TraumaTeam,av_zetatech_octant__basic_01_ep1,drone_destroyed,Duplicate = yes
 TraumaTeam,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_arasaka_01,Duplicate = yes
 TraumaTeam,av_zetatech_octant__basic_01_ep1,zetatech_octant_basic_border_patrol_01,Duplicate = yes
@@ -468,10 +721,14 @@ TraumaTeam,sq024_tt,corpo__traumateam_ma_pilot__lvl_01,Duplicate = yes
 TraumaTeam,sq024_tt,corpo__traumateam_ma_soldier__lvl1_01,Duplicate = yes
 TraumaTeam,sq024_tt,corpo__traumateam_ma_soldier__lvl2_01,Duplicate = yes
 TraumaTeam,sq024_tt,corpo__traumateam_ma_soldier__lvl3_01,Duplicate = yes
+TraumaTeam,sq024_tt,corpo__traumateam_ma_trauma_team_01_soldier,deleted from the sheet by RedFalcon (Do Not Use)
+TraumaTeam,sq024_tt,corpo__traumateam_ma_trauma_team_02_medic,deleted from the sheet by RedFalcon (Do Not Use)
+TraumaTeam,sq024_tt,corpo__traumateam_ma_trauma_team_03_bare_head,deleted from the sheet by RedFalcon (Do Not Use)
 UnaffiliatedCorpo,corpo__ep1_android_ma,corpo__android_ma_arasaka_droid__lvl2_01,Duplicate = yes
 UnaffiliatedCorpo,corpo__ep1_android_ma,corpo__android_ma_kang_tao_droid__lvl2_01,Duplicate = yes
 UnaffiliatedCorpo,corpo__ep1_android_ma,corpo__android_ma_maxtac_droid__lvl2_01,Duplicate = yes
 UnaffiliatedCorpo,corpo__ep1_android_ma,corpo__android_ma_militech_droid__lvl2_01,Duplicate = yes
+UnaffiliatedCorpo,corpo__ep1_android_ma,corpo__android_ma_ncpd_droid__lvl1_01,deleted from the sheet by RedFalcon (between the NCPD build and 2026-12-18 16:10)
 UnaffiliatedCorpo,corpo__ep1_android_ma,gang__android_ma_kangtao_droid__lvl2_01,Duplicate = yes
 UnaffiliatedCorpo,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_01,Duplicate = yes
 UnaffiliatedCorpo,corpo__ep1_civilianguard_ma,citizen__corporat_ma_after_work_02,Duplicate = yes
@@ -773,6 +1030,23 @@ UnaffiliatedCorpo,ma_std_rcr_11_ent_enforcer,corpo__generic_mb_security__lvl2_01
 UnaffiliatedCorpo,ma_std_rcr_11_ent_enforcer,corpo__generic_mb_security__lvl2_02,Duplicate = yes
 UnaffiliatedCorpo,ma_std_rcr_11_ent_enforcer,corpo__generic_mb_security__lvl2_03,Duplicate = yes
 UnaffiliatedCorpo,ma_std_rcr_11_ent_enforcer,corpo__generic_mb_security__lvl2_04,Duplicate = yes
+UnaffiliatedCorpo,reed,reed__q305__past_hallucinations,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed__q307__two_years_later,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_bodyguard,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_default,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_default_wet,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_default_wet_body,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_default_wet_head,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_paradise,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_paradise_beaten,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_paradise_no_glasses,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_tshirt,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_tshirt_blendable,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_vest,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_vest_leg_bandage,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_vest_leg_wound,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_vest_leg_wound_censored,deleted from the sheet by RedFalcon (Do Not Use)
+UnaffiliatedCorpo,reed,reed_vest_with_bag,deleted from the sheet by RedFalcon (Do Not Use)
 UnaffiliatedCorpo,service__municipial_ma,municipal_ma_municipal_ma_01,Duplicate = yes
 UnaffiliatedCorpo,service__municipial_ma,municipal_ma_municipal_ma_02,Duplicate = yes
 UnaffiliatedCorpo,service__municipial_ma,service__municipal_ma_city_cleaning_01,Duplicate = yes
@@ -825,7 +1099,13 @@ UnaffiliatedCorpo,service__worker_ma,service__worker_ma_technician_militech_02,D
 UnaffiliatedCorpo,service__worker_ma,service__worker_ma_technician_militech_03,Duplicate = yes
 UnaffiliatedCorpo,service__worker_ma,service__worker_ma_technician_militech_04,Duplicate = yes
 UnaffiliatedCorpo,sq006_conspiracy_soldier,corpo__generic_mb_black_masked__lvl3_01,Duplicate = yes
+UnaffiliatedCorpo,sts_ep1_07_kurt_droid,corpo__android_ma_kurtz_droid__lvl2_01,deleted from the sheet by RedFalcon (Do Not Use - Barghest)
 UnaffiliatedCorpo,sts_ep1_07_kurt_droid,corpo__android_ma_militech_droid__lvl2_01,Duplicate = yes
+UnaffiliatedCorpo,sts_ep1_07_kurt_worker_ma,man_average__sts_ep1_07__worker_01,deleted from the sheet by RedFalcon (Do Not Use - Barghest)
+UnaffiliatedCorpo,sts_ep1_07_kurt_worker_ma,man_average__sts_ep1_07__worker_02,deleted from the sheet by RedFalcon (Do Not Use - Barghest)
+UnaffiliatedCorpo,sts_ep1_12_androids,corpo__android_ma__sts_ep1_12__voodoo_droid_01,deleted from the sheet by RedFalcon (Do Not Use - VDB)
+UnaffiliatedCorpo,sts_ep1_12_androids,corpo__android_ma__sts_ep1_12__voodoo_droid_02,deleted from the sheet by RedFalcon (Do Not Use - VDB)
+UnaffiliatedCorpo,sts_ep1_12_boss,corpo__android_ma__sts_ep1_12__voodoo_boss,deleted from the sheet by RedFalcon (Do Not Use - VDB)
 UnaffiliatedCorpo,sts_ep1_13_guard_ma,corpo__generic_ma_black_masked__lvl2_01,Duplicate = yes
 UnaffiliatedCorpo,sts_ep1_13_guard_ma,corpo__generic_ma_black_masked__lvl3_01,Duplicate = yes
 UnaffiliatedCorpo,sts_ep1_13_guard_ma,corpo__generic_ma_fast_01,Duplicate = yes
